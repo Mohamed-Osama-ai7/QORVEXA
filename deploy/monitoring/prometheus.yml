@@ -1,0 +1,18 @@
+# QORVEXA monitoring: Prometheus scrape config (local/dev). Read-only: Prometheus only pulls.
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+rule_files:
+  - /etc/prometheus/alerts.yml
+
+scrape_configs:
+  - job_name: qorvexa-backend
+    metrics_path: /metrics
+    # PENDING: the backend does not expose /metrics until api/app.py is wired (needs Mohamed's
+    # approval). Until then this target shows as DOWN, which is expected.
+    static_configs:
+      - targets: ["host.docker.internal:8000"]
+        labels:
+          service: qorvexa-backend
+          environment: dev

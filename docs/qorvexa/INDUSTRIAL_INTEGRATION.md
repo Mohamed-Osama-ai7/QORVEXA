@@ -109,3 +109,32 @@ Packages: `backend/src/qorvexa/connectors/opcua/`, `connectors/simulated/opcua_t
 * The reconnect/health logic is duplicated between the MQTT and OPC UA connectors (about 50 lines); extract a shared base once a third connector (historian) needs it.
 * The real adapter needs `asyncua` and a `uv.lock` change (Technical Lead approval).
 * Simulator fix in this step: `SimulatedFactory.machine_ids` was added, and the simulated OPC UA server's time advances only with reads (not on connect).
+
+---
+
+# Step 6: Read-only historian ingestion (transport-agnostic)
+
+Packages: `backend/src/qorvexa/connectors/historian/`, `connectors/simulated/historian_transport.py` · tests: `backend/tests/test_historian_readonly.py` (19 cases).
+
+Different historians expose different APIs, so there is **no universal client here**. The connector runs on a `HistorianTransport` protocol with two operations, `query_page` and `close`; there is no write, annotate, delete or tag-management operation. A real adapter (REST, OPC UA HA, vendor SDK) is written per product **only when an approved endpoint and a documented interface exist**. Everything below is verified against `SimulatedHistorianTransport`, **not a real historian**.
+
+| Concern | Behaviour |
+|---|---|
+| Read-only | `ensure_read_only()` refuses a client exposing `write*`, `put`, `delete`, `send`, ... at construction; a test proves the connector touches only `query_page` and `close`. |
+| Approved tags | `ApprovedTag(historian_tag, factory_id, equipment_id, tag_id, unit)`. Only these are requested; rows for any other tag are dropped and counted (`unapproved`). |
+| Windows | `TimeWindow(start, end)`: timezone-aware, **start inclusive, end exclusive**, bounded span (default 366 days). Rows outside the window are dropped and counted (`outside_window`). |
+| Pagination | Opaque cursors. Bounded by `max_pages` and `max_points` (status `truncated`, with a resume cursor). A cursor that repeats is detected (`cursor_loop`) instead of looping forever. |
+| Failures | Retriable page errors retry with bounded exponential backoff (`RetryPolicy`, default 3 retries, 0.5 s doubling to 5 s). A non-retriable error, or retries exhausted, returns status `partial` with `error_category` and a `resume_cursor`; records already delivered stay delivered, and `fetch(window, resume_cursor=...)` continues without loss or duplication. `fetch` does not raise for server problems. |
+| Duplicates | Exact repeats of (tag, timestamp, value) within a fetch are counted and not delivered again; the same timestamp with a different value is a `conflict`: the first value wins and nothing is overwritten. |
+| Missing / quality | Missing values arrive as `MISSING` with `value=None`; source quality flags map to `DataQuality`. Nothing is interpolated or filled. |
+| Gaps | With `expected_interval_s`, per-series gap count, missing sample count and largest gap are **reported**, never filled. Opt-in. |
+| Time zones | Naive timestamps are refused (`INVALID`, `TIMESTAMP_NAIVE`) unless the processor is configured with `naive_timezone`; a zone is never guessed. |
+| Units | Per-tag `TagSpec` on the shared processor converts and records the rule (`conversion_rule`); unknown or mismatched units are `INVALID`. |
+| Health / metrics | `ConnectorHealth` (CONNECTED after a successful fetch, DISCONNECTED with the error category after a failed one), `qorvexa_connector_messages_total{connector,outcome}`, `qorvexa_historian_fetches_total{connector,status}`. A historian is query-driven, so there is no reconnect state machine; the caller decides the polling cadence. |
+
+## Known limits / open decisions
+* No real historian was tested: real pagination semantics, rate limits, time-zone behaviour and value-quality codes are unverified.
+* The processor's duplicate memory is bounded per series (default 1024); the fetch-level duplicate check is exact within one fetch (bounded by `max_points`) but not across separate fetches of overlapping windows.
+* Backfilled data should use a processor with `max_age_s=None`, otherwise old history is flagged `STALE`.
+* The shared reconnect logic (MQTT and OPC UA) was **not** extracted: the historian has no reconnect loop, so there is still no third consumer. Revisit if another streaming connector appears.
+* Small supporting changes in this step: `TelemetryProcessor.config` (read-only property) and `SimulatedFactory.start` / `.step` (read-only properties).

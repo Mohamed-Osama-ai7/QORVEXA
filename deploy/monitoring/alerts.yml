@@ -1,0 +1,59 @@
+# Alert rules over the metrics that exist in the code today. No metric is invented here;
+# tests/test_monitoring_configs.py fails if a rule references an unknown metric.
+groups:
+  - name: qorvexa-connectors
+    rules:
+      - alert: ConnectorDown
+        expr: qorvexa_connector_up == 0
+        for: 2m
+        labels: {severity: warning}
+        annotations:
+          summary: "Connector {{ $labels.connector }} is not connected"
+          description: "Read-only connector has been disconnected for 2 minutes. Data from it is UNKNOWN, not zero."
+
+      - alert: ConnectorReconnectStorm
+        expr: increase(qorvexa_connector_connection_failures_total[10m]) >= 5
+        for: 0m
+        labels: {severity: warning}
+        annotations:
+          summary: "Connector {{ $labels.connector }} failed to connect 5+ times in 10 min"
+          description: "Bounded reconnect may be exhausted; the connector stays FAILED until reset."
+
+      - alert: ConnectorRejectingMessages
+        expr: >
+          sum by (connector) (rate(qorvexa_connector_messages_total{outcome=~"rejected|parse_error"}[5m]))
+          / clamp_min(sum by (connector) (rate(qorvexa_connector_messages_total[5m])), 0.001) > 0.2
+        for: 10m
+        labels: {severity: warning}
+        annotations:
+          summary: "Connector {{ $labels.connector }}: over 20% of messages rejected"
+          description: "Check topic/payload format, units or the approved-tag list."
+
+      - alert: ConnectorSilent
+        expr: >
+          qorvexa_connector_up == 1
+          and sum by (connector) (rate(qorvexa_connector_messages_total[10m])) == 0
+        for: 10m
+        labels: {severity: warning}
+        annotations:
+          summary: "Connector {{ $labels.connector }} is connected but received nothing for 10 min"
+          description: "Possible stale source. Telemetry will be marked STALE/UNKNOWN."
+
+      - alert: OpcUaNodeErrors
+        expr: sum by (connector) (increase(qorvexa_opcua_node_errors_total[10m])) > 0
+        for: 10m
+        labels: {severity: info}
+        annotations:
+          summary: "OPC UA connector {{ $labels.connector }} reports node read errors"
+          description: "See the category label on qorvexa_opcua_node_errors_total."
+
+  - name: qorvexa-historian
+    rules:
+      - alert: HistorianFetchesIncomplete
+        expr: >
+          sum by (connector) (increase(qorvexa_historian_fetches_total{status!~"complete|empty"}[1h])) > 0
+        for: 0m
+        labels: {severity: warning}
+        annotations:
+          summary: "Historian {{ $labels.connector }} had partial/truncated/failed fetches in the last hour"
+          description: "Backfilled data may have gaps; the fetch report lists them and a resume cursor."
