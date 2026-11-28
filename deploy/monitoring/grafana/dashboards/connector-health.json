@@ -1,0 +1,217 @@
+{
+  "uid": "qorvexa-connectors",
+  "title": "QORVEXA - Connector health",
+  "tags": [
+    "qorvexa",
+    "connectors"
+  ],
+  "schemaVersion": 39,
+  "version": 1,
+  "editable": false,
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "refresh": "30s",
+  "description": "Read-only industrial connectors. Synthetic/simulated sources until real adapters are approved.",
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Connector up (1 = connected)",
+      "description": "0 means UNKNOWN data, not zero values.",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "qorvexa_connector_up",
+          "legendFormat": "{{connector}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Messages by outcome (/s)",
+      "description": "",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "sum by (connector, outcome) (rate(qorvexa_connector_messages_total[5m]))",
+          "legendFormat": "{{connector}} {{outcome}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "ops"
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Rejected + parse errors ratio",
+      "description": "",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "sum by (connector) (rate(qorvexa_connector_messages_total{outcome=~\"rejected|parse_error\"}[5m])) / clamp_min(sum by (connector) (rate(qorvexa_connector_messages_total[5m])), 0.001)",
+          "legendFormat": "{{connector}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percentunit"
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Connection failures (10 min)",
+      "description": "",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "sum by (connector) (increase(qorvexa_connector_connection_failures_total[10m]))",
+          "legendFormat": "{{connector}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "OPC UA node errors by category (10 min)",
+      "description": "",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "sum by (connector, category) (increase(qorvexa_opcua_node_errors_total[10m]))",
+          "legendFormat": "{{connector}} {{category}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      }
+    },
+    {
+      "id": 6,
+      "type": "timeseries",
+      "title": "Historian fetches by status (1 h)",
+      "description": "",
+      "datasource": {
+        "type": "prometheus",
+        "uid": "qorvexa-prometheus"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "prometheus",
+            "uid": "qorvexa-prometheus"
+          },
+          "expr": "sum by (connector, status) (increase(qorvexa_historian_fetches_total[1h]))",
+          "legendFormat": "{{connector}} {{status}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short"
+        },
+        "overrides": []
+      }
+    }
+  ]
+}

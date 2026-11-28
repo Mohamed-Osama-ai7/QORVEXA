@@ -84,6 +84,10 @@ class TelemetryProcessor:
         self._series: dict[SeriesKey, _Series] = {}
         self._lock = threading.Lock()
 
+    @property
+    def config(self) -> ProcessorConfig:
+        return self._cfg
+
     # -- public ------------------------------------------------------------------------------
 
     def process(self, raw: RawMeasurement) -> ProcessResult:

@@ -106,6 +106,14 @@ class SimulatedFactory:
         self._tick = 0
 
     @property
+    def start(self) -> datetime:
+        return self._start
+
+    @property
+    def step(self) -> timedelta:
+        return self._step
+
+    @property
     def machine_ids(self) -> tuple[str, ...]:
         return tuple(m.spec.equipment_id for m in self._machines)
 
