@@ -12,7 +12,7 @@ import logging
 from collections import deque
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 from random import Random
 from typing import Literal
 
@@ -20,6 +20,7 @@ from qorvexa.connectors.connector_health import BackoffPolicy, ConnectorHealth, 
 from qorvexa.connectors.opcua.status import error_category, is_good, severity
 from qorvexa.connectors.opcua.transport import NodeReading, OpcUaTransport, OpcUaTransportError
 from qorvexa.connectors.readonly import ensure_read_only
+from qorvexa.connectors.reconnect import Gate, ReconnectController
 from qorvexa.connectors.telemetry.models import (
     IDENTIFIER_PATTERN,
     RawMeasurement,
@@ -109,45 +110,37 @@ class OpcUaReadConnector:
         self._interval = subscription_interval_ms
         self._source = source
         self._clock = clock
-        self._backoff = backoff or BackoffPolicy()
-        self._rng = rng or Random(0)  # noqa: S311 - jitter only
         self._max_batch = max_batch
         self._id = connector_id
-        self._health = ConnectorHealth(
-            connector_id, "opcua", synthetic=source is TelemetrySource.SIMULATED
+        self._rc = ReconnectController(
+            connector_id=connector_id,
+            protocol="opcua",
+            synthetic=source is TelemetrySource.SIMULATED,
+            backoff=backoff,
+            rng=rng,
+            registry=registry,
         )
         self._msgs = registry.counter(
             "qorvexa_connector_messages_total",
             "Messages handled by industrial connectors, by outcome.",
             ["connector", "outcome"],
         )
-        self._fail = registry.counter(
-            "qorvexa_connector_connection_failures_total",
-            "Connection failures of industrial connectors.",
-            ["connector"],
-        )
-        self._up = registry.gauge(
-            "qorvexa_connector_up", "1 when the connector is connected.", ["connector"]
-        )
         self._node_err = registry.counter(
             "qorvexa_opcua_node_errors_total",
             "OPC UA per-node read errors by category.",
             ["connector", "category"],
         )
-        self._up.set(0, connector=self._id)
 
     @property
     def health(self) -> ConnectorHealth:
-        return self._health
+        return self._rc.health
 
     def reset(self) -> None:
-        self._health = self._health.evolve(
-            state=ConnectorState.DISCONNECTED, consecutive_failures=0, next_attempt_at=None
-        )
+        self._rc.reset()
 
     def close(self) -> None:
         try:
-            if self._mode == "subscribe" and self._health.state is ConnectorState.CONNECTED:
+            if self._mode == "subscribe" and self._rc.health.state is ConnectorState.CONNECTED:
                 self._transport.delete_subscription()
         except OpcUaTransportError:
             pass
@@ -155,16 +148,13 @@ class OpcUaReadConnector:
             try:
                 self._transport.close()
             finally:
-                self._health = self._health.evolve(
-                    state=ConnectorState.DISCONNECTED, next_attempt_at=None
-                )
-                self._up.set(0, connector=self._id)
+                self._rc.on_closed()
 
     # -- discovery (approved nodes only) -----------------------------------------------------
 
     def discover(self, root: str = "i=85", max_depth: int = 6) -> DiscoveryReport:
         """Browse from ``root`` and report which approved nodes exist. Requires a connection."""
-        if self._health.state is not ConnectorState.CONNECTED:
+        if self._rc.health.state is not ConnectorState.CONNECTED:
             raise RuntimeError("connect (step) before discover")
         found: set[str] = set()
         unapproved = 0
@@ -199,21 +189,18 @@ class OpcUaReadConnector:
 
     def step(self) -> OpcUaStepSummary:
         now = self._clock()
-        h = self._health
-        if h.state is ConnectorState.FAILED:
+        gate = self._rc.gate(now)
+        if gate in (Gate.STOPPED, Gate.WAIT):
             return OpcUaStepSummary()
-        if h.state is not ConnectorState.CONNECTED:
-            if h.next_attempt_at is not None and now < h.next_attempt_at:
-                return OpcUaStepSummary()
-            if not self._try_connect(now):
-                return OpcUaStepSummary()
+        if gate is Gate.ATTEMPT and not self._try_connect(now):
+            return OpcUaStepSummary()
         try:
             if self._mode == "poll":
                 readings = self._transport.read(self._ids)
             else:
                 readings = self._transport.poll_changes(self._max_batch)
         except OpcUaTransportError as exc:
-            self._on_failure(now, exc.category)
+            self._rc.on_failure(now, exc.category)
             return OpcUaStepSummary()
         return self._handle(readings, now)
 
@@ -223,50 +210,10 @@ class OpcUaReadConnector:
             if self._mode == "subscribe":
                 self._transport.create_subscription(self._ids, self._interval)
         except OpcUaTransportError as exc:
-            self._on_failure(now, exc.category)
+            self._rc.on_failure(now, exc.category)
             return False
-        self._health = self._health.evolve(
-            state=ConnectorState.CONNECTED,
-            last_connected_at=now,
-            consecutive_failures=0,
-            next_attempt_at=None,
-            total_connections=self._health.total_connections + 1,
-        )
-        self._up.set(1, connector=self._id)
-        log.info(
-            "connector connected",
-            extra={"component": "opcua", "event_type": "connect", "connector_id": self._id},
-        )
+        self._rc.on_connected(now)
         return True
-
-    def _on_failure(self, now: datetime, category: str) -> None:
-        h = self._health
-        failures = h.consecutive_failures + 1
-        self._fail.inc(connector=self._id)
-        self._up.set(0, connector=self._id)
-        extra = {"component": "opcua", "connector_id": self._id, "error_category": category}
-        if failures >= self._backoff.max_attempts:
-            self._health = h.evolve(
-                state=ConnectorState.FAILED,
-                consecutive_failures=failures,
-                last_error_category=category,
-                next_attempt_at=None,
-            )
-            log.error(
-                "reconnect limit reached; connector stopped",
-                extra={**extra, "event_type": "reconnect_limit"},
-            )
-            return
-        delay = self._backoff.delay(failures, self._rng)
-        self._health = h.evolve(
-            state=ConnectorState.DISCONNECTED,
-            consecutive_failures=failures,
-            last_error_category=category,
-            next_attempt_at=now + timedelta(seconds=delay),
-        )
-        log.warning(
-            "connector disconnected; will retry", extra={**extra, "event_type": "disconnect"}
-        )
 
     def _to_raw(self, reading: NodeReading, node: ApprovedNode) -> RawMeasurement:
         status = reading.status_code
@@ -313,9 +260,9 @@ class OpcUaReadConnector:
             else:
                 rejected += 1
                 self._msgs.inc(connector=self._id, outcome="rejected")
-        h = self._health
+        h = self._rc.health
         total = len(readings)
-        self._health = h.evolve(
+        self._rc.update(
             last_message_at=now if total else h.last_message_at,
             messages_received=h.messages_received + total,
             records_accepted=h.records_accepted + accepted,

@@ -40,3 +40,16 @@ Rules:
 - Scenarios are single-change builders; combine by concatenating `changes` in a hand-built `Scenario`.
 - Common-random-number pairing is not used.
 - Not yet exposed via API/UI (`api/` needs Mohamed's approval).
+
+## Observed reliability from telemetry (`observed.py`)
+
+`analyze_reliability(snapshots, until)` turns an ordered history of `MachineStateSnapshot` (from `connectors/telemetry/machine_state.py`) into repair times, wall-clock times between failures, availability and coverage. `propose_failure_model(obs)` then returns a `FailureProposal`: exponential time-to-failure (observed mean) and a triangular repair time (min, median, max).
+
+Rules (all tested):
+- **UNKNOWN is never DOWN.** It is reported as unknown time and excluded from every statistic.
+- A DOWN episode counts only if fully observed (known state before and after).
+- A time-to-failure span that contains UNKNOWN time, planned MAINTENANCE or an incomplete episode is discarded (and counted), never guessed.
+- The proposal is refused (`INSUFFICIENT_DATA`, `LOW_COVERAGE`) below 10 repairs, 10 time-to-failure samples or 80 % known coverage.
+- The proposal is **never applied automatically**; it carries `requires_human_confirmation=True`, lists its assumptions, and is flagged `synthetic` when any input was synthetic.
+
+Limits: the exponential/triangular shapes are heuristics, not fitted or goodness-of-fit-tested distributions. State codes follow the *proposed* `StateCode` convention (not yet agreed project-wide). Tested on constructed histories only.

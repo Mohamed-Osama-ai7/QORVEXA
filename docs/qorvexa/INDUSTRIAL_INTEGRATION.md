@@ -106,7 +106,7 @@ Packages: `backend/src/qorvexa/connectors/opcua/`, `connectors/simulated/opcua_t
 * Not tested against a real server: real session/subscription semantics, certificate trust, publishing intervals and keep-alives are untested.
 * The named StatusCodes in `status.py` should be checked against the OPC UA reference before use against a real server.
 * `validate_edge_endpoint` rejects private and loopback addresses, so a lab or plant server on a private network cannot be configured through it today. That is an existing, deliberate policy; the Technical Lead must decide how approved private endpoints are allowed.
-* The reconnect/health logic is duplicated between the MQTT and OPC UA connectors (about 50 lines); extract a shared base once a third connector (historian) needs it.
+* ~~Reconnect logic duplicated between MQTT and OPC UA~~ -- resolved: both now use `connectors/reconnect.py::ReconnectController` (backoff, FAILED/`reset()`, health, `qorvexa_connector_up` and `..._connection_failures_total`, per-protocol logger names unchanged). The historian has no reconnect loop (it retries per fetch with `RetryPolicy`), so it does not use it.
 * The real adapter needs `asyncua` and a `uv.lock` change (Technical Lead approval).
 * Simulator fix in this step: `SimulatedFactory.machine_ids` was added, and the simulated OPC UA server's time advances only with reads (not on connect).
 
