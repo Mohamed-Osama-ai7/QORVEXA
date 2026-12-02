@@ -1,10 +1,10 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { DigitalTwinLab } from '../features/twin/DigitalTwinLab'
+import { DigitalTwinWorkspace } from '../features/twin/workspace/DigitalTwinWorkspace'
 
 export const Route = createFileRoute('/twin')({
   component: TwinPage,
 })
 
 function TwinPage() {
-  return <DigitalTwinLab />
+  return <DigitalTwinWorkspace />
 }
