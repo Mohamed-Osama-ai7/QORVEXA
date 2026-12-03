@@ -1,0 +1,106 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "logical_cpus": 12,
+    "highs_threads": 1
+  },
+  "pool_startup_s": 1.8339686999970581,
+  "workloads": {
+    "small": {
+      "variables": 20,
+      "rows": 1,
+      "integer_columns": 20,
+      "bnb_nodes_reported": 1,
+      "reps": 5,
+      "compile_ms": {
+        "median_ms": 7.7028999985486735,
+        "min_ms": 7.216099998913705,
+        "max_ms": 8.108199999696808
+      },
+      "direct_highs_ms": {
+        "median_ms": 9.748599997692509,
+        "min_ms": 9.522399999696063,
+        "max_ms": 44.938099999853875
+      },
+      "spawn_per_job_ms": {
+        "median_ms": 1949.7627000000648,
+        "min_ms": 1926.9944000006944,
+        "max_ms": 1972.5309999994352
+      },
+      "warm_pool_roundtrip_ms": {
+        "median_ms": 10.692600000766106,
+        "min_ms": 10.140899998077657,
+        "max_ms": 11.669899999105837
+      },
+      "pool_overhead_vs_direct_ms": 0.9440000030735973,
+      "incumbent_exact_verification_ms": {
+        "median_ms": 0.44049999996786937,
+        "min_ms": 0.36869999894406646,
+        "max_ms": 0.5400000009103678
+      },
+      "end_to_end_in_process_ms": {
+        "median_ms": 19.962599999416852,
+        "min_ms": 18.85250000123051,
+        "max_ms": 21.817500000906875
+      },
+      "end_to_end_pool_ms": {
+        "median_ms": 20.487400001002243,
+        "min_ms": 20.02569999967818,
+        "max_ms": 21.48030000171275
+      },
+      "end_to_end_non_solver_ms": 10.214000001724344,
+      "outcome": "UNKNOWN",
+      "milp_status": "SOLVER_REPORTED_WITHIN_GAP",
+      "pool_outcome_matches": true
+    },
+    "hard": {
+      "variables": 40,
+      "rows": 12,
+      "integer_columns": 40,
+      "bnb_nodes_reported": 99,
+      "reps": 3,
+      "compile_ms": {
+        "median_ms": 105.56150000047637,
+        "min_ms": 99.82360000140034,
+        "max_ms": 112.04660000294098
+      },
+      "direct_highs_ms": {
+        "median_ms": 775.3025000019989,
+        "min_ms": 763.434700002108,
+        "max_ms": 775.6382000006852
+      },
+      "spawn_per_job_ms": {
+        "median_ms": 2702.752099998179,
+        "min_ms": 2673.5062999978254,
+        "max_ms": 2731.9978999985324
+      },
+      "warm_pool_roundtrip_ms": {
+        "median_ms": 748.9814000000479,
+        "min_ms": 744.7835000020859,
+        "max_ms": 754.0524000032747
+      },
+      "pool_overhead_vs_direct_ms": -26.32110000195098,
+      "incumbent_exact_verification_ms": {
+        "median_ms": 1.7692000001261476,
+        "min_ms": 1.7688999978417996,
+        "max_ms": 1.9139999967592303
+      },
+      "end_to_end_in_process_ms": {
+        "median_ms": 894.0285999997286,
+        "min_ms": 857.4190999970597,
+        "max_ms": 990.3897000003781
+      },
+      "end_to_end_pool_ms": {
+        "median_ms": 904.5870000009018,
+        "min_ms": 855.1923999984865,
+        "max_ms": 940.6101000022318
+      },
+      "end_to_end_non_solver_ms": 118.72609999772976,
+      "outcome": "UNKNOWN",
+      "milp_status": "SOLVER_REPORTED_WITHIN_GAP",
+      "pool_outcome_matches": true
+    }
+  },
+  "orphans_after_shutdown": []
+}

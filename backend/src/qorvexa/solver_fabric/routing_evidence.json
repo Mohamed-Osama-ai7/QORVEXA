@@ -1,0 +1,56 @@
+{
+  "source": "benchmarks/solver_cpsat/bench_cpsat.py",
+  "versions": {
+    "highspy": "1.16.0",
+    "ortools": "9.15.6755"
+  },
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "cpu_count": 12
+  },
+  "configuration": {
+    "threads": 1,
+    "time_limit_seconds": 20.0,
+    "mip_relative_gap": 0.0001,
+    "mip_absolute_gap": 1e-06,
+    "presolve": true,
+    "highs_mode": "in-process",
+    "cpsat_mode": "in-process"
+  },
+  "faster_margin": 1.2,
+  "families": {
+    "BINARY_ASSIGNMENT": {
+      "samples": 6,
+      "cpsat_faster": 3,
+      "highs_faster": 1,
+      "median_speedup_cpsat": 1.228,
+      "ratio_min": 0.509,
+      "ratio_max": 2.468
+    },
+    "BINARY_GENERAL": {
+      "samples": 6,
+      "cpsat_faster": 6,
+      "highs_faster": 0,
+      "median_speedup_cpsat": 8.632,
+      "ratio_min": 1.813,
+      "ratio_max": 22.125
+    },
+    "INTEGER_BIG_M": {
+      "samples": 6,
+      "cpsat_faster": 0,
+      "highs_faster": 6,
+      "median_speedup_cpsat": 0.212,
+      "ratio_min": 0.02,
+      "ratio_max": 0.506
+    },
+    "INTEGER_GENERAL": {
+      "samples": 7,
+      "cpsat_faster": 5,
+      "highs_faster": 2,
+      "median_speedup_cpsat": 2.701,
+      "ratio_min": 0.543,
+      "ratio_max": 3.715
+    }
+  }
+}

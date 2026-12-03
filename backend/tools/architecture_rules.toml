@@ -1,0 +1,76 @@
+# Architecture rules checked by tools/architecture_check.py.
+# Units are top-level packages/modules of `qorvexa`; packages in split_packages are split one level
+# (industrial.ontology, ...). Patterns use fnmatch ("industrial.*"). Import cycles between units are
+# always checked (built-in rule "cycle"). Known violations live in architecture_baseline.toml.
+
+split_packages = ["industrial"]
+
+[[rule]]
+id = "contracts-leaf"
+kind = "only_allowed_imports"
+description = "contracts is the shared vocabulary layer: it may import only config, never a domain package"
+units = ["contracts"]
+allowed = ["config"]
+
+[[rule]]
+id = "config-leaf"
+kind = "only_allowed_imports"
+description = "config is a leaf: it imports no other qorvexa unit"
+units = ["config"]
+allowed = []
+
+[[rule]]
+id = "request-context-leaf"
+kind = "only_allowed_imports"
+description = "request_context holds one convention (the request id) and must stay a leaf"
+units = ["request_context"]
+allowed = []
+
+[[rule]]
+id = "nothing-imports-api"
+kind = "forbidden_importers"
+description = "api is the composition root: no other unit may import it"
+targets = ["api"]
+allowed_importers = []
+
+[[rule]]
+id = "storage-independent-of-identity"
+kind = "forbidden_edges"
+description = "db must not depend on auth, api or copilot; it states the scope it needs as a protocol"
+sources = ["db"]
+targets = ["auth", "api", "copilot"]
+
+[[rule]]
+id = "solver-fabric-isolated"
+kind = "only_allowed_imports"
+description = "solver_fabric depends only on the problem IR, contracts and config, never on domain, storage or api code"
+units = ["solver_fabric"]
+allowed = ["verification", "problem_ir", "contracts", "config"]
+
+[[rule]]
+id = "verification-independent"
+kind = "only_allowed_imports"
+description = "independent verification sees only the canonical model and contracts, never a producer"
+units = ["verification"]
+allowed = ["problem_ir", "contracts"]
+
+[[rule]]
+id = "problem-ir-leaf"
+kind = "only_allowed_imports"
+description = "problem_ir (Canonical Problem IR) is solver-independent: it may import only contracts"
+units = ["problem_ir"]
+allowed = ["contracts"]
+
+[[rule]]
+id = "domain-solver-port"
+kind = "forbidden_edges"
+description = "domain packages reach optimization through contracts.solver_port, never the concrete solver_fabric"
+sources = ["industrial.*", "anomaly", "assets", "copilot", "decision", "knowledge", "ml", "twin"]
+targets = ["solver_fabric"]
+
+[[rule]]
+id = "domain-infra-free"
+kind = "forbidden_third_party"
+description = "domain and application packages import no web framework, ORM, HTTP client or solver library"
+units = ["anomaly", "assets", "copilot", "data", "decision", "evaluation", "industrial.*", "knowledge", "ml", "problem_ir", "twin", "verification"]
+libraries = ["fastapi", "starlette", "uvicorn", "sqlalchemy", "httpx", "requests", "highspy", "ortools", "osqp", "pyscipopt"]

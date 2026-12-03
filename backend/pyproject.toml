@@ -1,13 +1,16 @@
 [project]
-name = "factorymind"
+name = "qorvexa"
 version = "0.1.0"
-description = "FactoryMind CDT: uncertainty-aware, evidence-grounded industrial decision support (research prototype)."
+description = "QORVEXA: uncertainty-aware, evidence-grounded industrial decision support and optimization fabric."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-license = "MIT"
+license = { text = "Proprietary" }
 dependencies = [
     "fastapi>=0.162.2",
+    "highspy==1.16.0",
     "numpy>=2.3",
+    "ortools>=9.15,<10",
+    "osqp>=1.1.3,<2",
     "pandas>=3.1.1",
     "pyarrow>=26.0.1",
     "pydantic>=2.14.3",
@@ -18,6 +21,12 @@ dependencies = [
     "sqlalchemy>=2.1.8",
     "uvicorn>=0.32",
 ]
+
+# SCIP is optional: its wheels bundle third-party native libraries (Ipopt EPL-2.0, MUMPS CeCILL-C,
+# Intel Fortran/OpenMP runtimes) whose redistribution terms are under review. The fabric detects it
+# at run time; without it SCIP is simply not registered as available. `uv sync --extra scip`.
+[project.optional-dependencies]
+scip = ["pyscipopt>=6.3,<7"]
 
 [dependency-groups]
 dev = [
@@ -33,7 +42,7 @@ requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/factorymind"]
+packages = ["src/qorvexa", "src/factorymind"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -56,10 +65,15 @@ ignore = []
 python_version = "3.12"
 strict = true
 mypy_path = "src"
-packages = ["factorymind"]
+packages = ["qorvexa"]
 plugins = ["pydantic.mypy"]
 
 # scikit-learn and joblib ship no type information.
 [[tool.mypy.overrides]]
 module = ["sklearn.*", "joblib.*"]
+ignore_missing_imports = true
+
+# OR-Tools (graph/routing), OSQP and SciPy sparse ship no usable type information.
+[[tool.mypy.overrides]]
+module = ["ortools.graph.*", "ortools.constraint_solver.*", "osqp.*", "scipy.*"]
 ignore_missing_imports = true

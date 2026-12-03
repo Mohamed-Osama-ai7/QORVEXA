@@ -4,17 +4,54 @@ evaluation results come from the real MetroPT-3 data."""
 from __future__ import annotations
 
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 import numpy as np
 import pandas as pd
 import pytest
 
-from factorymind.data.metropt3 import ANALOG_SENSORS, DIGITAL_SENSORS
+from qorvexa.data.metropt3 import ANALOG_SENSORS, DIGITAL_SENSORS
+from tests.settings_isolation import hermetic_settings
+
+TEST_MODEL_KEY = "test-only-model-signing-key-not-a-secret-0123456789"
 
 if TYPE_CHECKING:
-    from factorymind.anomaly.service import AnomalyService
+    from collections.abc import Iterator
+
+    from qorvexa.anomaly.service import AnomalyService
     from tests.auth_helpers import AuthKit
+
+
+@pytest.fixture(autouse=True)
+def _hermetic_settings(monkeypatch: pytest.MonkeyPatch) -> Iterator[None]:
+    """Tests never read a developer's ``backend/.env`` or ambient ``FACTORYMIND_*`` variables;
+    a test that needs a setting passes it explicitly or sets it with ``monkeypatch``.
+
+    ``monkeypatch`` is set up before this fixture and torn down after it, so on teardown the
+    cache is cleared first and the original environment and ``env_file`` are then restored."""
+    with hermetic_settings(monkeypatch):
+        _use_test_model_key(monkeypatch)
+        yield
+
+
+def _use_test_model_key(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Runtime models load only when signed, so test producers and loaders share one key.
+
+    Supplied where ``artifact_trust`` reads configuration, not through the environment, which must
+    stay free of ``QORVEXA_*`` variables. A key a test configures itself is left alone."""
+    from pydantic import SecretStr
+
+    from qorvexa import artifact_trust
+
+    configured = artifact_trust.get_settings
+
+    def with_test_key() -> Any:
+        settings = configured()
+        if settings.model_signing_key is not None:
+            return settings
+        return settings.model_copy(update={"model_signing_key": SecretStr(TEST_MODEL_KEY)})
+
+    monkeypatch.setattr(artifact_trust, "get_settings", with_test_key)
 
 
 def simulate_apu(
@@ -90,17 +127,21 @@ def kit(tmp_path: Path) -> AuthKit:
 @pytest.fixture(scope="session")
 def anomaly_service(tmp_path_factory: pytest.TempPathFactory) -> AnomalyService:
     """A real model trained on simulated telemetry plus that telemetry for replay."""
-    from factorymind.anomaly import experiment
-    from factorymind.anomaly.service import AnomalyService, load_bundle, load_warning_bundle
-    from factorymind.data import metropt3
+    from qorvexa.anomaly import experiment
+    from qorvexa.anomaly.service import AnomalyService, load_bundle, load_warning_bundle
+    from qorvexa.artifact_trust import ArtifactTrust
+    from qorvexa.data import metropt3
     from tests.test_anomaly_experiment import REPORTS, config, telemetry
 
     output = experiment.run(config(), telemetry(), REPORTS)
     root = tmp_path_factory.mktemp("service")
-    experiment.save(output, root / "artifacts", "unit-model")
+    trust = ArtifactTrust(TEST_MODEL_KEY.encode())  # session scope: no per-test environment
+    experiment.save(output, root / "artifacts", "unit-model", trust=trust)
     processed = root / "processed"
     (processed / metropt3.DATASET_ID).mkdir(parents=True)
     telemetry().to_parquet(processed / metropt3.DATASET_ID / "telemetry.parquet")
-    bundle, card = load_bundle(root / "artifacts" / "models", "unit-model")
-    warning_bundle = load_warning_bundle(root / "artifacts" / "models", "unit-model", bundle)
+    bundle, card = load_bundle(root / "artifacts" / "models", "unit-model", trust=trust)
+    warning_bundle = load_warning_bundle(
+        root / "artifacts" / "models", "unit-model", bundle, trust=trust
+    )
     return AnomalyService(bundle, card, processed, REPORTS, warning_bundle=warning_bundle)

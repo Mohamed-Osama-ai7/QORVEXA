@@ -16,7 +16,10 @@ export interface HybridSearchResponse {
   accessible_chunks: number;
   items: HybridSearchHit[];
   query: string;
+  query_kg_node_ids?: string[];
+  query_variants?: string[];
   related_kg_edges?: KgEdge[];
+  reranked?: boolean;
   safety_note: string;
   /** @minimum 0 */
   total_indexed_chunks: number;

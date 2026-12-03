@@ -1,0 +1,696 @@
+{
+ "data": "SYNTHETIC (qorvexa.industrial.lot_sizing.synthetic, seeded); not factory data",
+ "machine": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "cpu_count": 12
+ },
+ "versions": {
+  "HiGHS": "1.16.0",
+  "SCIP": "6.3.0",
+  "CP-SAT": "9.15.6755"
+ },
+ "configuration": {
+  "threads": 1,
+  "deadline_seconds": 60.0,
+  "mip_relative_gap": 0.0001,
+  "reps": 1,
+  "timing": "wall time of the whole pipeline (formulate, ingress, solve, both verifications)"
+ },
+ "deterministic": [
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-101-3x2x4",
+   "products": 3,
+   "machines": 2,
+   "periods": 4,
+   "variables": 72,
+   "binaries": 24,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 247.68,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 3344.685575757576,
+     "verified_cost": 3344.685575757576,
+     "verified": true,
+     "max_violation": 0.0
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 498.24,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 3344.685575757576,
+     "verified_cost": 3344.685575757576,
+     "verified": true,
+     "max_violation": 3.06697416486805e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 48 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-102-4x2x6",
+   "products": 4,
+   "machines": 2,
+   "periods": 6,
+   "variables": 144,
+   "binaries": 48,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 422.31,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 7919.964571428569,
+     "verified_cost": 7919.964571428578,
+     "verified": true,
+     "max_violation": 1.7184939560338926e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 401.96,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 7919.9645714285725,
+     "verified_cost": 7919.96457142857,
+     "verified": true,
+     "max_violation": 1.403258468757329e-12
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 96 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-103-5x3x6",
+   "products": 5,
+   "machines": 3,
+   "periods": 6,
+   "variables": 180,
+   "binaries": 60,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 1609.72,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 8837.043999999134,
+     "verified_cost": 8837.044000002077,
+     "verified": true,
+     "max_violation": 2.8855425257923717e-11
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 1190.27,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 8837.044000000002,
+     "verified_cost": 8837.044000000002,
+     "verified": true,
+     "max_violation": 8.171241461241152e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 120 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-104-6x3x8",
+   "products": 6,
+   "machines": 3,
+   "periods": 8,
+   "variables": 288,
+   "binaries": 96,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3826.72,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 9554.097163211058,
+     "verified_cost": 9554.09716321106,
+     "verified": true,
+     "max_violation": 1.7763568394002505e-14
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3412.03,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 9553.722426368951,
+     "verified_cost": 9553.722426368955,
+     "verified": true,
+     "max_violation": 7.425171588693047e-13
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 192 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-105-8x4x8",
+   "products": 8,
+   "machines": 4,
+   "periods": 8,
+   "variables": 384,
+   "binaries": 128,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 6976.03,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 16518.437380996198,
+     "verified_cost": 16518.4373809962,
+     "verified": true,
+     "max_violation": 2.3574477181680553e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 9195.43,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 16518.437380996198,
+     "verified_cost": 16518.437380996,
+     "verified": true,
+     "max_violation": 1.5210447893866254e-11
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 256 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "CLSP_SETUP_TIMES",
+   "instance": "SYN-106-10x4x10",
+   "products": 10,
+   "machines": 4,
+   "periods": 10,
+   "variables": 600,
+   "binaries": 200,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 13272.98,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 24879.904564102566,
+     "verified_cost": 24879.904564102573,
+     "verified": true,
+     "max_violation": 4.090752006505605e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 23863.6,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 24879.904564102566,
+     "verified_cost": 24879.904564102566,
+     "verified": true,
+     "max_violation": 1.5631940186722205e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 400 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "ENERGY_TOU",
+   "instance": "SYN-201-3x2x6",
+   "products": 3,
+   "machines": 2,
+   "periods": 6,
+   "variables": 108,
+   "binaries": 36,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 246.56,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 4380.542357142855,
+     "verified_cost": 4380.5423571429,
+     "verified": true,
+     "max_violation": 1.6024250844882264e-12
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 1183.36,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 4380.542357142857,
+     "verified_cost": 4380.542357142857,
+     "verified": true,
+     "max_violation": 2.669450514710687e-15
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 72 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "ENERGY_TOU",
+   "instance": "SYN-202-4x2x9",
+   "products": 4,
+   "machines": 2,
+   "periods": 9,
+   "variables": 216,
+   "binaries": 72,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3080.94,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 9003.430568181819,
+     "verified_cost": 9003.430568181833,
+     "verified": true,
+     "max_violation": 1.103330760088283e-12
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 2650.42,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 9003.430568181817,
+     "verified_cost": 9003.430568181822,
+     "verified": true,
+     "max_violation": 5.556666238248908e-13
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 144 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "ENERGY_TOU",
+   "instance": "SYN-203-5x3x9",
+   "products": 5,
+   "machines": 3,
+   "periods": 9,
+   "variables": 270,
+   "binaries": 90,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3923.82,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 10958.177166665268,
+     "verified_cost": 10958.177166667632,
+     "verified": true,
+     "max_violation": 2.965556689105142e-10
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 5446.85,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 10958.177166347314,
+     "verified_cost": 10958.177166347314,
+     "verified": true,
+     "max_violation": 4.848484635999739e-08
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 180 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "ENERGY_TOU",
+   "instance": "SYN-204-6x3x12",
+   "products": 6,
+   "machines": 3,
+   "periods": 12,
+   "variables": 432,
+   "binaries": 144,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 5423.26,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 20450.345954545453,
+     "verified_cost": 20450.34595454548,
+     "verified": true,
+     "max_violation": 4.405364961712621e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 10116.82,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 20450.34595454546,
+     "verified_cost": 20450.345954545508,
+     "verified": true,
+     "max_violation": 7.862007736843067e-12
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 288 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "ENERGY_TOU",
+   "instance": "SYN-205-8x4x12",
+   "products": 8,
+   "machines": 4,
+   "periods": 12,
+   "variables": 576,
+   "binaries": 192,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 1858.43,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 19083.609176392685,
+     "verified_cost": 19083.609176392685,
+     "verified": true,
+     "max_violation": 7.105427357601002e-15
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 2705.86,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 19083.609176392692,
+     "verified_cost": 19083.60917639275,
+     "verified": true,
+     "max_violation": 3.410605131648481e-13
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 384 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "MAINTENANCE_LABOR",
+   "instance": "SYN-301-3x2x5",
+   "products": 3,
+   "machines": 2,
+   "periods": 5,
+   "variables": 90,
+   "binaries": 30,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 648.62,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 5033.764902255629,
+     "verified_cost": 5033.764902255662,
+     "verified": true,
+     "max_violation": 9.023892744153272e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3461.51,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 5033.764902255639,
+     "verified_cost": 5033.764902255639,
+     "verified": true,
+     "max_violation": 1.687538997430238e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 60 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "MAINTENANCE_LABOR",
+   "instance": "SYN-302-4x2x6",
+   "products": 4,
+   "machines": 2,
+   "periods": 6,
+   "variables": 144,
+   "binaries": 48,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 935.25,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 6261.703934210512,
+     "verified_cost": 6261.703934210934,
+     "verified": true,
+     "max_violation": 1.4802296368935556e-11
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3000.65,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 6261.703934210525,
+     "verified_cost": 6261.703934210527,
+     "verified": true,
+     "max_violation": 1.0658141036401503e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 96 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "MAINTENANCE_LABOR",
+   "instance": "SYN-303-5x3x6",
+   "products": 5,
+   "machines": 3,
+   "periods": 6,
+   "variables": 180,
+   "binaries": 60,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 1789.25,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 7636.917487179487,
+     "verified_cost": 7636.917487179488,
+     "verified": true,
+     "max_violation": 1.7926809206311634e-14
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 3306.42,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 7636.917487179487,
+     "verified_cost": 7636.917487179488,
+     "verified": true,
+     "max_violation": 1.6342482922482303e-14
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 120 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "MAINTENANCE_LABOR",
+   "instance": "SYN-304-6x3x8",
+   "products": 6,
+   "machines": 3,
+   "periods": 8,
+   "variables": 288,
+   "binaries": 96,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 961.74,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 10846.631249999999,
+     "verified_cost": 10846.631250000002,
+     "verified": true,
+     "max_violation": 3.552713678800501e-14
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 655.51,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 10846.63125,
+     "verified_cost": 10846.631249999982,
+     "verified": true,
+     "max_violation": 4.222566740708089e-12
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 192 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  },
+  {
+   "family": "MAINTENANCE_LABOR",
+   "instance": "SYN-305-8x4x8",
+   "products": 8,
+   "machines": 4,
+   "periods": 8,
+   "variables": 384,
+   "binaries": 128,
+   "method": "DETERMINISTIC_MILP",
+   "engines": {
+    "HiGHS": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 8412.33,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 17035.17317744361,
+     "verified_cost": 17035.173177443616,
+     "verified": true,
+     "max_violation": 6.394884621840902e-13
+    },
+    "SCIP": {
+     "status": "VERIFIED_PLAN",
+     "wall_ms": 9801.48,
+     "solver_outcome": "UNKNOWN",
+     "optimality": "MILP SOLVER_REPORTED_WITHIN_GAP (solver-reported, relative gap 0.0001)",
+     "solver_objective": 17035.17317744361,
+     "verified_cost": 17035.173177443612,
+     "verified": true,
+     "max_violation": 3.2507330161024584e-13
+    },
+    "CP-SAT": {
+     "rejected": "cannot represent the model: CONTINUOUS_VARIABLE: 256 continuous column(s); CP-SAT needs integer columns only"
+    }
+   }
+  }
+ ],
+ "stochastic": [
+  {
+   "family": "STOCHASTIC_DEMAND",
+   "instance": "SYN-401-2x1x4",
+   "scenarios": 3,
+   "de_variables": 64,
+   "engine": "HiGHS",
+   "wall_ms_all_solves": 567.22,
+   "RP": 5150.0548499999995,
+   "EV": 3484.4801688000025,
+   "EEV": 5627.6797671350005,
+   "WS": 3957.1495938000003,
+   "VSS": 477.6249171350004,
+   "EVPI": 1192.9052561999995,
+   "VSS_percent_of_RP": 9.274,
+   "relations_hold": true
+  },
+  {
+   "family": "STOCHASTIC_DEMAND",
+   "instance": "SYN-402-3x2x4",
+   "scenarios": 3,
+   "de_variables": 120,
+   "engine": "HiGHS",
+   "wall_ms_all_solves": 933.59,
+   "RP": 6005.8992333333335,
+   "EV": 4283.623599866667,
+   "EEV": 6419.524223071667,
+   "WS": 4300.741315466675,
+   "VSS": 413.6249897383329,
+   "EVPI": 1705.1579178666584,
+   "VSS_percent_of_RP": 6.887,
+   "relations_hold": true
+  },
+  {
+   "family": "STOCHASTIC_DEMAND",
+   "instance": "SYN-403-3x2x6",
+   "scenarios": 5,
+   "de_variables": 252,
+   "engine": "HiGHS",
+   "wall_ms_all_solves": 2720.0,
+   "RP": 5149.492,
+   "EV": 3685.5630222222226,
+   "EEV": 6606.809688888889,
+   "WS": 3676.4332444446445,
+   "VSS": 1457.317688888889,
+   "EVPI": 1473.0587555553557,
+   "VSS_percent_of_RP": 28.3,
+   "relations_hold": true
+  },
+  {
+   "family": "STOCHASTIC_DEMAND",
+   "instance": "SYN-404-4x2x6",
+   "scenarios": 5,
+   "de_variables": 336,
+   "engine": "HiGHS",
+   "wall_ms_all_solves": 5426.75,
+   "RP": 6197.621111111115,
+   "EV": 4851.553244444476,
+   "EEV": 7314.337688888927,
+   "WS": 4917.534560000003,
+   "VSS": 1116.7165777778123,
+   "EVPI": 1280.0865511111117,
+   "VSS_percent_of_RP": 18.018,
+   "relations_hold": true
+  },
+  {
+   "family": "STOCHASTIC_DEMAND",
+   "instance": "SYN-405-5x3x6",
+   "scenarios": 7,
+   "de_variables": 540,
+   "engine": "HiGHS",
+   "wall_ms_all_solves": 17685.16,
+   "RP": 12966.131306963794,
+   "EV": 9473.582065195296,
+   "EEV": 14607.945627432655,
+   "WS": 9653.050958620268,
+   "VSS": 1641.81432046886,
+   "EVPI": 3313.0803483435266,
+   "VSS_percent_of_RP": 12.662,
+   "relations_hold": true
+  }
+ ],
+ "summary_p50_by_family": {
+  "CLSP_SETUP_TIMES": {
+   "HiGHS": {
+    "verified_runs": 6,
+    "p50_ms": 2718.22
+   },
+   "SCIP": {
+    "verified_runs": 6,
+    "p50_ms": 2301.15
+   }
+  },
+  "ENERGY_TOU": {
+   "HiGHS": {
+    "verified_runs": 5,
+    "p50_ms": 3080.94
+   },
+   "SCIP": {
+    "verified_runs": 5,
+    "p50_ms": 2705.86
+   }
+  },
+  "MAINTENANCE_LABOR": {
+   "HiGHS": {
+    "verified_runs": 5,
+    "p50_ms": 961.74
+   },
+   "SCIP": {
+    "verified_runs": 5,
+    "p50_ms": 3306.42
+   }
+  }
+ }
+}

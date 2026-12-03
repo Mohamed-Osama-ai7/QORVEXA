@@ -1,0 +1,1964 @@
+{
+ "machine": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "cpu_count": 12
+ },
+ "versions": {
+  "HiGHS": "1.16.0",
+  "OR-Tools MinCostFlow": "9.15.6755",
+  "OR-Tools Routing": "9.15.6755",
+  "OSQP": "1.1.3",
+  "SCIP": "6.3.0",
+  "CP-SAT": "9.15.6755"
+ },
+ "configuration": {
+  "threads": 1,
+  "time_limit_seconds": 10.0,
+  "reps": 3,
+  "min_samples_p50": 5,
+  "min_samples_p95": 20,
+  "memory": "process peak working set after the run (process-wide, monotone)"
+ },
+ "generic_instances": [
+  {
+   "instance": "production-planning-8x4-s1",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 8.172,
+     "solve_ms": 0.82,
+     "verify_ms": 0.135,
+     "total_ms": 9.127,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -122.0
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 8,
+   "constraints": 4,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "production-planning-15x6-s2",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 19.775,
+     "solve_ms": 0.905,
+     "verify_ms": 0.241,
+     "total_ms": 20.951,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -162.0
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 15,
+   "constraints": 6,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "production-planning-30x10-s3",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 57.927,
+     "solve_ms": 1.382,
+     "verify_ms": 0.622,
+     "total_ms": 60.021,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -197.75
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 30,
+   "constraints": 10,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "production-planning-50x14-s4",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 144.893,
+     "solve_ms": 1.815,
+     "verify_ms": 1.149,
+     "total_ms": 147.983,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -238.0
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 50,
+   "constraints": 14,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "production-planning-80x20-s5",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 278.798,
+     "solve_ms": 3.225,
+     "verify_ms": 2.336,
+     "total_ms": 284.429,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -210.0
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 80,
+   "constraints": 20,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "production-planning-120x25-s6",
+   "family": "PRODUCTION_PLANNING",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 595.336,
+     "solve_ms": 5.945,
+     "verify_ms": 4.499,
+     "total_ms": 605.78,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -182.0
+    },
+    "SCIP": {
+     "unsupported": true
+    },
+    "CP-SAT": {
+     "unsupported": true
+    }
+   },
+   "structure": "LP",
+   "variables": 120,
+   "constraints": 25,
+   "binary": 0,
+   "integer": 0
+  },
+  {
+   "instance": "product-mix-6x3-s1",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 4.326,
+     "solve_ms": 14.352,
+     "verify_ms": 0.242,
+     "total_ms": 19.044,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -157.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 5.164,
+     "solve_ms": 6.696,
+     "verify_ms": 0.255,
+     "total_ms": 13.287,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -157.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 4.918,
+     "solve_ms": 5.217,
+     "verify_ms": 0.119,
+     "total_ms": 10.246,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -157.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 6,
+   "constraints": 3,
+   "binary": 0,
+   "integer": 6
+  },
+  {
+   "instance": "product-mix-10x4-s2",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 9.32,
+     "solve_ms": 19.771,
+     "verify_ms": 0.199,
+     "total_ms": 29.291,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -165.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 9.803,
+     "solve_ms": 6.856,
+     "verify_ms": 0.171,
+     "total_ms": 16.682,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -165.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 9.026,
+     "solve_ms": 5.577,
+     "verify_ms": 0.153,
+     "total_ms": 14.657,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -165.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 10,
+   "constraints": 4,
+   "binary": 0,
+   "integer": 10
+  },
+  {
+   "instance": "product-mix-14x5-s3",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 15.185,
+     "solve_ms": 3.894,
+     "verify_ms": 0.497,
+     "total_ms": 19.581,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -153.00000000000003
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 15.18,
+     "solve_ms": 6.99,
+     "verify_ms": 0.245,
+     "total_ms": 22.417,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -153.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 13.753,
+     "solve_ms": 5.738,
+     "verify_ms": 0.221,
+     "total_ms": 19.709,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -153.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 14,
+   "constraints": 5,
+   "binary": 0,
+   "integer": 14
+  },
+  {
+   "instance": "product-mix-18x6-s4",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 21.956,
+     "solve_ms": 15.351,
+     "verify_ms": 0.311,
+     "total_ms": 37.212,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -197.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 22.652,
+     "solve_ms": 6.74,
+     "verify_ms": 0.323,
+     "total_ms": 29.967,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -197.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 21.666,
+     "solve_ms": 7.458,
+     "verify_ms": 0.296,
+     "total_ms": 29.426,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -197.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 18,
+   "constraints": 6,
+   "binary": 0,
+   "integer": 18
+  },
+  {
+   "instance": "product-mix-22x6-s5",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 25.738,
+     "solve_ms": 13.428,
+     "verify_ms": 0.364,
+     "total_ms": 39.33,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -187.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 26.954,
+     "solve_ms": 5.933,
+     "verify_ms": 0.378,
+     "total_ms": 33.276,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -187.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 25.134,
+     "solve_ms": 5.958,
+     "verify_ms": 0.332,
+     "total_ms": 31.357,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -187.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 22,
+   "constraints": 6,
+   "binary": 0,
+   "integer": 22
+  },
+  {
+   "instance": "product-mix-26x7-s6",
+   "family": "PRODUCT_MIX",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 35.347,
+     "solve_ms": 12.133,
+     "verify_ms": 0.433,
+     "total_ms": 49.084,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -432.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 34.608,
+     "solve_ms": 6.305,
+     "verify_ms": 0.444,
+     "total_ms": 41.356,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -432.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 35.985,
+     "solve_ms": 7.277,
+     "verify_ms": 0.439,
+     "total_ms": 43.14,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -432.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 26,
+   "constraints": 7,
+   "binary": 0,
+   "integer": 26
+  },
+  {
+   "instance": "assignment-6",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 15.139,
+     "solve_ms": 13.018,
+     "verify_ms": 0.425,
+     "total_ms": 28.582,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 26.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 15.815,
+     "solve_ms": 7.88,
+     "verify_ms": 0.56,
+     "total_ms": 24.584,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 26.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 14.059,
+     "solve_ms": 6.145,
+     "verify_ms": 0.387,
+     "total_ms": 20.676,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 26.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 36,
+   "constraints": 12,
+   "binary": 36,
+   "integer": 0
+  },
+  {
+   "instance": "assignment-8",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 24.275,
+     "solve_ms": 13.811,
+     "verify_ms": 0.697,
+     "total_ms": 38.719,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 30.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 26.595,
+     "solve_ms": 7.835,
+     "verify_ms": 0.701,
+     "total_ms": 35.399,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 30.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 26.739,
+     "solve_ms": 9.228,
+     "verify_ms": 0.642,
+     "total_ms": 36.601,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 30.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 64,
+   "constraints": 16,
+   "binary": 64,
+   "integer": 0
+  },
+  {
+   "instance": "assignment-10",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 40.922,
+     "solve_ms": 12.544,
+     "verify_ms": 1.005,
+     "total_ms": 54.822,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 40.09,
+     "solve_ms": 8.429,
+     "verify_ms": 1.001,
+     "total_ms": 49.529,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 40.429,
+     "solve_ms": 11.885,
+     "verify_ms": 1.037,
+     "total_ms": 53.352,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 100,
+   "constraints": 20,
+   "binary": 100,
+   "integer": 0
+  },
+  {
+   "instance": "assignment-12",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 57.075,
+     "solve_ms": 13.307,
+     "verify_ms": 1.483,
+     "total_ms": 71.865,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 31.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 68.224,
+     "solve_ms": 11.59,
+     "verify_ms": 1.515,
+     "total_ms": 79.472,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 31.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 62.97,
+     "solve_ms": 17.668,
+     "verify_ms": 1.448,
+     "total_ms": 82.086,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 31.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 144,
+   "constraints": 24,
+   "binary": 144,
+   "integer": 0
+  },
+  {
+   "instance": "assignment-14",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 82.041,
+     "solve_ms": 13.716,
+     "verify_ms": 1.87,
+     "total_ms": 99.387,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 98.78,
+     "solve_ms": 14.245,
+     "verify_ms": 2.394,
+     "total_ms": 120.491,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 85.93,
+     "solve_ms": 23.817,
+     "verify_ms": 1.888,
+     "total_ms": 110.86,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 196,
+   "constraints": 28,
+   "binary": 196,
+   "integer": 0
+  },
+  {
+   "instance": "gap-12x4",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 24.15,
+     "solve_ms": 12.95,
+     "verify_ms": 0.513,
+     "total_ms": 37.941,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 24.895,
+     "solve_ms": 7.221,
+     "verify_ms": 0.522,
+     "total_ms": 32.644,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 23.339,
+     "solve_ms": 7.364,
+     "verify_ms": 0.513,
+     "total_ms": 31.224,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 40.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 48,
+   "constraints": 16,
+   "binary": 48,
+   "integer": 0
+  },
+  {
+   "instance": "gap-16x4",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 29.453,
+     "solve_ms": 12.934,
+     "verify_ms": 0.665,
+     "total_ms": 43.05,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 62.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 30.181,
+     "solve_ms": 7.785,
+     "verify_ms": 0.609,
+     "total_ms": 38.293,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 62.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 33.026,
+     "solve_ms": 9.491,
+     "verify_ms": 0.811,
+     "total_ms": 43.322,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 62.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 64,
+   "constraints": 20,
+   "binary": 64,
+   "integer": 0
+  },
+  {
+   "instance": "gap-20x5",
+   "family": "ASSIGNMENT",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 51.936,
+     "solve_ms": 35.884,
+     "verify_ms": 1.048,
+     "total_ms": 89.04,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 82.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 51.807,
+     "solve_ms": 10.168,
+     "verify_ms": 1.147,
+     "total_ms": 63.871,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 81.99999999999999
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 50.365,
+     "solve_ms": 19.731,
+     "verify_ms": 0.967,
+     "total_ms": 71.063,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 82.0
+    }
+   },
+   "structure": "BINARY_ASSIGNMENT",
+   "variables": 100,
+   "constraints": 25,
+   "binary": 100,
+   "integer": 0
+  },
+  {
+   "instance": "job-shop-3jobs",
+   "family": "JOB_SHOP",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 8.211,
+     "solve_ms": 9.8,
+     "verify_ms": 0.239,
+     "total_ms": 18.277,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 13.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 7.849,
+     "solve_ms": 10.444,
+     "verify_ms": 0.234,
+     "total_ms": 18.528,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 13.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 7.846,
+     "solve_ms": 5.371,
+     "verify_ms": 0.22,
+     "total_ms": 13.398,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 13.0
+    }
+   },
+   "structure": "INTEGER_BIG_M",
+   "variables": 13,
+   "constraints": 18,
+   "binary": 6,
+   "integer": 7
+  },
+  {
+   "instance": "job-shop-4jobs",
+   "family": "JOB_SHOP",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 15.024,
+     "solve_ms": 13.06,
+     "verify_ms": 0.429,
+     "total_ms": 28.253,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 19.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 15.243,
+     "solve_ms": 13.029,
+     "verify_ms": 0.384,
+     "total_ms": 28.747,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 19.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 13.792,
+     "solve_ms": 6.929,
+     "verify_ms": 0.338,
+     "total_ms": 21.058,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 19.0
+    }
+   },
+   "structure": "INTEGER_BIG_M",
+   "variables": 21,
+   "constraints": 32,
+   "binary": 12,
+   "integer": 9
+  },
+  {
+   "instance": "job-shop-5jobs",
+   "family": "JOB_SHOP",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 22.574,
+     "solve_ms": 68.235,
+     "verify_ms": 0.663,
+     "total_ms": 91.838,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 22.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 40.8,
+     "solve_ms": 28.001,
+     "verify_ms": 0.761,
+     "total_ms": 66.277,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 22.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 36.415,
+     "solve_ms": 21.894,
+     "verify_ms": 1.131,
+     "total_ms": 59.181,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 22.0
+    }
+   },
+   "structure": "INTEGER_BIG_M",
+   "variables": 31,
+   "constraints": 50,
+   "binary": 20,
+   "integer": 11
+  },
+  {
+   "instance": "job-shop-6jobs",
+   "family": "JOB_SHOP",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 43.636,
+     "solve_ms": 112.982,
+     "verify_ms": 0.823,
+     "total_ms": 157.441,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 24.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 33.282,
+     "solve_ms": 85.994,
+     "verify_ms": 0.798,
+     "total_ms": 119.422,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 24.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 32.495,
+     "solve_ms": 15.913,
+     "verify_ms": 0.707,
+     "total_ms": 48.725,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 24.0
+    }
+   },
+   "structure": "INTEGER_BIG_M",
+   "variables": 43,
+   "constraints": 72,
+   "binary": 30,
+   "integer": 13
+  },
+  {
+   "instance": "job-shop-7jobs",
+   "family": "JOB_SHOP",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 44.414,
+     "solve_ms": 371.568,
+     "verify_ms": 0.976,
+     "total_ms": 416.922,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 43.336,
+     "solve_ms": 2309.345,
+     "verify_ms": 1.001,
+     "total_ms": 2353.682,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 45.024,
+     "solve_ms": 50.508,
+     "verify_ms": 0.946,
+     "total_ms": 95.784,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 29.0
+    }
+   },
+   "structure": "INTEGER_BIG_M",
+   "variables": 57,
+   "constraints": 98,
+   "binary": 42,
+   "integer": 15
+  },
+  {
+   "instance": "workforce-7d-6s-s1",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 4.167,
+     "solve_ms": 19.262,
+     "verify_ms": 0.163,
+     "total_ms": 23.784,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 147.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 4.152,
+     "solve_ms": 5.589,
+     "verify_ms": 0.137,
+     "total_ms": 9.844,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 147.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 3.762,
+     "solve_ms": 4.354,
+     "verify_ms": 0.119,
+     "total_ms": 8.827,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 147.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 6,
+   "constraints": 7,
+   "binary": 0,
+   "integer": 6
+  },
+  {
+   "instance": "workforce-7d-8s-s2",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 5.112,
+     "solve_ms": 18.943,
+     "verify_ms": 0.183,
+     "total_ms": 24.334,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 124.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 5.041,
+     "solve_ms": 5.529,
+     "verify_ms": 0.159,
+     "total_ms": 10.61,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 124.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 5.102,
+     "solve_ms": 4.303,
+     "verify_ms": 0.142,
+     "total_ms": 9.543,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 124.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 8,
+   "constraints": 7,
+   "binary": 0,
+   "integer": 8
+  },
+  {
+   "instance": "workforce-14d-8s-s3",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 7.893,
+     "solve_ms": 3.706,
+     "verify_ms": 0.2,
+     "total_ms": 11.791,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 168.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 8.254,
+     "solve_ms": 5.429,
+     "verify_ms": 0.205,
+     "total_ms": 13.887,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 168.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 8.448,
+     "solve_ms": 4.93,
+     "verify_ms": 0.189,
+     "total_ms": 13.517,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 168.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 8,
+   "constraints": 14,
+   "binary": 0,
+   "integer": 8
+  },
+  {
+   "instance": "workforce-14d-10s-s4",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 10.816,
+     "solve_ms": 20.281,
+     "verify_ms": 0.285,
+     "total_ms": 31.386,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 143.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 10.974,
+     "solve_ms": 6.184,
+     "verify_ms": 0.269,
+     "total_ms": 17.285,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 143.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 10.323,
+     "solve_ms": 5.113,
+     "verify_ms": 0.247,
+     "total_ms": 15.828,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 143.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 10,
+   "constraints": 14,
+   "binary": 0,
+   "integer": 10
+  },
+  {
+   "instance": "workforce-21d-12s-s5",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 17.169,
+     "solve_ms": 18.217,
+     "verify_ms": 0.396,
+     "total_ms": 35.84,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 144.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 16.954,
+     "solve_ms": 6.062,
+     "verify_ms": 0.357,
+     "total_ms": 23.327,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 144.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 16.983,
+     "solve_ms": 6.058,
+     "verify_ms": 0.371,
+     "total_ms": 23.434,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 144.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 12,
+   "constraints": 21,
+   "binary": 0,
+   "integer": 12
+  },
+  {
+   "instance": "workforce-28d-12s-s6",
+   "family": "WORKFORCE",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 21.885,
+     "solve_ms": 18.148,
+     "verify_ms": 0.473,
+     "total_ms": 40.364,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 150.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 21.708,
+     "solve_ms": 6.819,
+     "verify_ms": 0.44,
+     "total_ms": 29.233,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 150.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 21.438,
+     "solve_ms": 6.957,
+     "verify_ms": 0.429,
+     "total_ms": 28.334,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": 150.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 12,
+   "constraints": 28,
+   "binary": 0,
+   "integer": 12
+  },
+  {
+   "instance": "knapsack-20x1-s1",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 7.576,
+     "solve_ms": 10.081,
+     "verify_ms": 0.207,
+     "total_ms": 17.864,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -99.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 7.867,
+     "solve_ms": 5.148,
+     "verify_ms": 0.22,
+     "total_ms": 13.154,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -99.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 8.048,
+     "solve_ms": 3.694,
+     "verify_ms": 0.192,
+     "total_ms": 11.977,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -99.0
+    }
+   },
+   "structure": "BINARY_GENERAL",
+   "variables": 20,
+   "constraints": 1,
+   "binary": 20,
+   "integer": 0
+  },
+  {
+   "instance": "knapsack-30x3-s2",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 21.817,
+     "solve_ms": 119.299,
+     "verify_ms": 0.388,
+     "total_ms": 141.48,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -96.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 22.191,
+     "solve_ms": 45.222,
+     "verify_ms": 0.372,
+     "total_ms": 66.66,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -96.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 21.799,
+     "solve_ms": 21.088,
+     "verify_ms": 0.37,
+     "total_ms": 43.399,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -96.0
+    }
+   },
+   "structure": "BINARY_GENERAL",
+   "variables": 30,
+   "constraints": 3,
+   "binary": 30,
+   "integer": 0
+  },
+  {
+   "instance": "knapsack-35x6-s3",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 43.893,
+     "solve_ms": 649.492,
+     "verify_ms": 1.122,
+     "total_ms": 694.504,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -101.00000000000074
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 43.849,
+     "solve_ms": 90.554,
+     "verify_ms": 0.636,
+     "total_ms": 136.4,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -101.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 43.081,
+     "solve_ms": 31.486,
+     "verify_ms": 0.548,
+     "total_ms": 75.696,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -101.0
+    }
+   },
+   "structure": "BINARY_GENERAL",
+   "variables": 35,
+   "constraints": 6,
+   "binary": 35,
+   "integer": 0
+  },
+  {
+   "instance": "knapsack-25x2-s4",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 14.021,
+     "solve_ms": 9.907,
+     "verify_ms": 0.263,
+     "total_ms": 23.993,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -104.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 14.052,
+     "solve_ms": 6.5,
+     "verify_ms": 0.272,
+     "total_ms": 20.728,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -104.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 13.915,
+     "solve_ms": 5.334,
+     "verify_ms": 0.27,
+     "total_ms": 19.515,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -104.0
+    }
+   },
+   "structure": "BINARY_GENERAL",
+   "variables": 25,
+   "constraints": 2,
+   "binary": 25,
+   "integer": 0
+  },
+  {
+   "instance": "knapsack-45x8-s5",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 70.793,
+     "solve_ms": 591.853,
+     "verify_ms": 1.645,
+     "total_ms": 663.204,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -138.00000000000009
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 71.222,
+     "solve_ms": 84.651,
+     "verify_ms": 0.893,
+     "total_ms": 156.802,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -138.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 78.567,
+     "solve_ms": 45.216,
+     "verify_ms": 0.853,
+     "total_ms": 122.488,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -138.0
+    }
+   },
+   "structure": "BINARY_GENERAL",
+   "variables": 45,
+   "constraints": 8,
+   "binary": 45,
+   "integer": 0
+  },
+  {
+   "instance": "integer-15x5",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 19.182,
+     "solve_ms": 28.15,
+     "verify_ms": 0.315,
+     "total_ms": 47.65,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -225.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 19.11,
+     "solve_ms": 10.736,
+     "verify_ms": 0.334,
+     "total_ms": 29.82,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -225.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 16.83,
+     "solve_ms": 8.501,
+     "verify_ms": 0.249,
+     "total_ms": 25.346,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -225.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 15,
+   "constraints": 5,
+   "binary": 0,
+   "integer": 15
+  },
+  {
+   "instance": "integer-30x8",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 50.893,
+     "solve_ms": 111.689,
+     "verify_ms": 1.215,
+     "total_ms": 166.03,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -480.00000000027103
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 50.948,
+     "solve_ms": 9.453,
+     "verify_ms": 1.184,
+     "total_ms": 63.107,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -480.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 57.097,
+     "solve_ms": 30.917,
+     "verify_ms": 0.574,
+     "total_ms": 92.448,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -480.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 30,
+   "constraints": 8,
+   "binary": 0,
+   "integer": 30
+  },
+  {
+   "instance": "integer-20x6",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 25.53,
+     "solve_ms": 5.339,
+     "verify_ms": 0.346,
+     "total_ms": 31.056,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -378.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 25.043,
+     "solve_ms": 8.037,
+     "verify_ms": 0.362,
+     "total_ms": 33.417,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -378.0
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 25.811,
+     "solve_ms": 8.409,
+     "verify_ms": 0.348,
+     "total_ms": 35.026,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -378.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 20,
+   "constraints": 6,
+   "binary": 0,
+   "integer": 20
+  },
+  {
+   "instance": "integer-25x5",
+   "family": "INTEGER_OPTIMIZATION",
+   "engines": {
+    "HiGHS": {
+     "reps": 3,
+     "compile_ms": 26.96,
+     "solve_ms": 28.752,
+     "verify_ms": 0.397,
+     "total_ms": 59.404,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -434.0
+    },
+    "SCIP": {
+     "reps": 3,
+     "compile_ms": 25.619,
+     "solve_ms": 11.424,
+     "verify_ms": 0.839,
+     "total_ms": 38.033,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -433.99999999999994
+    },
+    "CP-SAT": {
+     "reps": 3,
+     "compile_ms": 25.801,
+     "solve_ms": 12.78,
+     "verify_ms": 0.39,
+     "total_ms": 38.959,
+     "peak_working_set_mb": 0.0,
+     "status": "FINISHED/OPTIMAL",
+     "verified": true,
+     "objective": -434.0
+    }
+   },
+   "structure": "INTEGER_GENERAL",
+   "variables": 25,
+   "constraints": 5,
+   "binary": 0,
+   "integer": 25
+  }
+ ],
+ "typed_instances": [
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-6n-15arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.104,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 346,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-8n-15arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.095,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 63,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-10n-33arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.174,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 124,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-14n-80arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.243,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 193,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-20n-151arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.439,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 87,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "NETWORK_FLOW",
+   "instance": "flow-30n-341arcs",
+   "engine": "OR-Tools MinCostFlow",
+   "solve_ms": 0.814,
+   "status": "OPTIMAL",
+   "verification": "CERTIFIED_OPTIMAL",
+   "objective": 140,
+   "certified_optimal": true,
+   "residual_negative_cycle": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-6c-1v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.0,
+   "solve_ms": 1.996,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 212,
+   "exact_optimum_held_karp": 212,
+   "gap_to_optimum_percent": 0.0,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-8c-1v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.0,
+   "solve_ms": 1.953,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 232,
+   "exact_optimum_held_karp": 232,
+   "gap_to_optimum_percent": 0.0,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-10c-1v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.3,
+   "solve_ms": 300.997,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 210,
+   "exact_optimum_held_karp": 210,
+   "gap_to_optimum_percent": 0.0,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-11c-1v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.3,
+   "solve_ms": 301.272,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 252,
+   "exact_optimum_held_karp": 252,
+   "gap_to_optimum_percent": 0.0,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-12c-1v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.5,
+   "solve_ms": 501.135,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 266,
+   "exact_optimum_held_karp": 266,
+   "gap_to_optimum_percent": 0.0,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-20c-3v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.5,
+   "solve_ms": 501.443,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 362,
+   "exact_optimum_held_karp": null,
+   "gap_to_optimum_percent": null,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  },
+  {
+   "family": "ROUTING",
+   "instance": "routing-30c-4v",
+   "engine": "OR-Tools Routing",
+   "improve_seconds": 0.5,
+   "solve_ms": 501.458,
+   "status": "SUCCESS",
+   "verification": "VERIFIED_FEASIBLE",
+   "objective": 592,
+   "exact_optimum_held_karp": null,
+   "gap_to_optimum_percent": null,
+   "certified_optimal": false,
+   "peak_working_set_mb": 0.0
+  }
+ ],
+ "history_summary_by_structure": {
+  "BINARY_ASSIGNMENT": {
+   "CP-SAT": {
+    "runs": 24,
+    "verified_runs": 24,
+    "success_rate": 1.0,
+    "p50_ms": 10.69,
+    "p95_ms": 23.82
+   },
+   "HiGHS": {
+    "runs": 24,
+    "verified_runs": 24,
+    "success_rate": 1.0,
+    "p50_ms": 13.16,
+    "p95_ms": 35.88
+   },
+   "SCIP": {
+    "runs": 24,
+    "verified_runs": 24,
+    "success_rate": 1.0,
+    "p50_ms": 8.15,
+    "p95_ms": 14.24
+   }
+  },
+  "BINARY_GENERAL": {
+   "CP-SAT": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 21.09,
+    "p95_ms": null
+   },
+   "HiGHS": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 119.3,
+    "p95_ms": null
+   },
+   "SCIP": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 45.22,
+    "p95_ms": null
+   }
+  },
+  "INTEGER_BIG_M": {
+   "CP-SAT": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 15.91,
+    "p95_ms": null
+   },
+   "HiGHS": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 68.23,
+    "p95_ms": null
+   },
+   "SCIP": {
+    "runs": 15,
+    "verified_runs": 15,
+    "success_rate": 1.0,
+    "p50_ms": 28.0,
+    "p95_ms": null
+   }
+  },
+  "INTEGER_GENERAL": {
+   "CP-SAT": {
+    "runs": 48,
+    "verified_runs": 48,
+    "success_rate": 1.0,
+    "p50_ms": 6.01,
+    "p95_ms": 24.57
+   },
+   "HiGHS": {
+    "runs": 48,
+    "verified_runs": 48,
+    "success_rate": 1.0,
+    "p50_ms": 18.18,
+    "p95_ms": 82.66
+   },
+   "SCIP": {
+    "runs": 48,
+    "verified_runs": 48,
+    "success_rate": 1.0,
+    "p50_ms": 6.72,
+    "p95_ms": 11.18
+   }
+  },
+  "LP": {
+   "HiGHS": {
+    "runs": 18,
+    "verified_runs": 18,
+    "success_rate": 1.0,
+    "p50_ms": 1.6,
+    "p95_ms": null
+   }
+  }
+ }
+}

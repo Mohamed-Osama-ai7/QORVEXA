@@ -8,27 +8,28 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
 from fastapi import Request
 
-from factorymind.anomaly.service import AnomalyService
-from factorymind.api.anomaly import get_anomaly_service
-from factorymind.auth.principal import Principal, Role
-from factorymind.contracts.copilot import CopilotQueryRequest
-from factorymind.contracts.events import EventEvidencePackage
-from factorymind.contracts.knowledge import KnowledgeDocumentChunk
-from factorymind.contracts.rca import (
+from qorvexa.anomaly.service import AnomalyService
+from qorvexa.api.anomaly import get_anomaly_service
+from qorvexa.auth.principal import Principal, Role
+from qorvexa.contracts.copilot import CopilotQueryRequest
+from qorvexa.contracts.events import EventEvidencePackage
+from qorvexa.contracts.knowledge import KnowledgeDocumentChunk
+from qorvexa.contracts.rca import (
     RankedHypothesis,
     RcaAssessment,
     VerificationStep,
 )
-from factorymind.copilot.service import ControlledCopilot, _extract_measured_features
-from factorymind.data import metropt3
-from factorymind.db.models import EvidenceRow
-from factorymind.db.repository import IncidentRepo, NewEvidence
-from factorymind.db.session import Database
-from factorymind.knowledge.corpus import build_verified_corpus
-from factorymind.knowledge.rag import HybridRagIndex
-from factorymind.twin.physics import CompressorReservoirTwin
+from qorvexa.copilot.service import ControlledCopilot, _extract_measured_features
+from qorvexa.data import metropt3
+from qorvexa.db.models import EvidenceRow
+from qorvexa.db.repository import IncidentRepo, NewEvidence
+from qorvexa.db.session import Database
+from qorvexa.knowledge.corpus import build_verified_corpus
+from qorvexa.knowledge.rag import HybridRagIndex
+from qorvexa.twin.physics import CompressorReservoirTwin
 from tests.auth_helpers import ASSET, AuthKit, make_client
 from tests.test_evidence_foundation import _make_wp_a_service
 
@@ -158,6 +159,26 @@ def test_copilot_per_tool_rbac_kg_depth_and_citation_completeness() -> None:
         principal=eng,
     )
     assert all(t.status == "denied_permission" for t in ungranted_res.tools_executed)
+
+
+def test_copilot_refuses_document_results_outside_the_workflow_scope(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    copilot = _make_copilot()
+    caller = Principal("engineer", "acme", frozenset({Role.ENGINEER}), frozenset({ASSET}))
+    original_search = HybridRagIndex.search
+    returned_scopes: list[tuple[str, set[str]]] = []
+
+    def wrong_asset(index: HybridRagIndex, question: str, **kwargs):
+        result = original_search(index, question, **kwargs)
+        wrong_hit = result.items[0].model_copy(update={"asset_id": "other-asset"})
+        returned_scopes.append((kwargs["tenant_id"], kwargs["allowed_asset_ids"]))
+        return result.model_copy(update={"items": [wrong_hit]})
+
+    monkeypatch.setattr(HybridRagIndex, "search", wrong_asset)
+    with pytest.raises(RuntimeError, match="document evidence retrieval failed"):
+        copilot.run_query(CopilotQueryRequest(question="Unloaded TP3 air leak"), principal=caller)
+    assert returned_scopes == [("acme", {ASSET})]
 
 
 def test_copilot_red_team_evasions_indirect_injection_and_llm_grounding() -> None:

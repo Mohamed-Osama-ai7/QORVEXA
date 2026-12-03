@@ -12,5 +12,6 @@ export type SearchKnowledgeMode = typeof SearchKnowledgeMode[keyof typeof Search
 export const SearchKnowledgeMode = {
   bm25_only: 'bm25_only',
   dense_svd_only: 'dense_svd_only',
+  dense_neural_only: 'dense_neural_only',
   hybrid_rrf: 'hybrid_rrf',
 } as const;

@@ -2,8 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, "feat/**"]
+    branches: [main, integration, "feat/**", "fix/**", "research/**", "test/**", "docs/**"]
   pull_request:
+    branches: [main, integration]
 
 permissions:
   contents: read
@@ -24,7 +25,8 @@ jobs:
         with:
           version: "0.13.7"
       - name: Install (locked)
-        run: uv sync --locked
+        # the optional SCIP engine is installed for testing only; it is not a runtime dependency
+        run: uv sync --locked --extra scip
       - name: Lint
         run: uv run ruff check .
       - name: Format
@@ -33,6 +35,14 @@ jobs:
         run: uv run mypy
       - name: Tests (includes OpenAPI contract drift check)
         run: uv run pytest
+      - name: Evaluation benchmarks validate (offline, no dataset)
+        run: |
+          uv run python -m qorvexa.evaluation validate benchmarks/qorvexa/rca_cases.v0.jsonl
+          uv run python -m qorvexa.evaluation validate benchmarks/qorvexa/retrieval_cases.v0.jsonl
+          uv run python -m qorvexa.evaluation validate benchmarks/qorvexa/rca_cases.v1.jsonl
+          uv run python -m qorvexa.evaluation validate benchmarks/qorvexa/retrieval_cases.v1.jsonl
+          uv run python -m qorvexa.evaluation splits check --manifest benchmarks/qorvexa/splits.v1.json
+          uv run python -m qorvexa.evaluation audit --rca-cases benchmarks/qorvexa/rca_cases.v1.jsonl --retrieval-cases benchmarks/qorvexa/retrieval_cases.v1.jsonl --strict
 
   frontend:
     runs-on: ubuntu-latest

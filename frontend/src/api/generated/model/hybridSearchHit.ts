@@ -15,11 +15,13 @@ export interface HybridSearchHit {
   bm25_score: number;
   chunk_id: string;
   doc_id: string;
+  graph_score?: number | null;
   license: string;
   linked_node_ids?: string[];
   provenance_origin: HybridSearchHitProvenanceOrigin;
   /** @minimum 1 */
   rank: number;
+  rerank_score?: number | null;
   rrf_score: number;
   section: string;
   semantic_score: number;

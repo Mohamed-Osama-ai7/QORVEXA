@@ -1,0 +1,15 @@
+# Known architecture violations (baseline) for tools/architecture_check.py.
+# Every entry needs a reason. The check fails on a violation that is NOT listed here and on an entry
+# that no longer occurs, so this file can only shrink on purpose. `tracks` points at the roadmap item
+# that removes the entry.
+
+# R1 removed the two import cycles and their three edge violations (see docs/reports/arch_hardening).
+# R2 removed the four domain -> solver_fabric entries (contracts.solver_port and qorvexa.problem_ir).
+
+[[known]]
+rule = "domain-infra-free"
+from = "copilot"
+to = "sqlalchemy"
+reason = "copilot/service.py uses the ORM models and session directly; needs a storage port (not in scope of R1)"
+tracks = "G14"
+

@@ -1,0 +1,5512 @@
+{
+ "records": [
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-8x4-s1",
+   "solve_ms": 0.677,
+   "total_ms": 7.494,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -122.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-8x4-s1",
+   "solve_ms": 0.677,
+   "total_ms": 7.494,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -122.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-8x4-s1",
+   "solve_ms": 0.677,
+   "total_ms": 7.494,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -122.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-15x6-s2",
+   "solve_ms": 0.867,
+   "total_ms": 18.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -162.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-15x6-s2",
+   "solve_ms": 0.867,
+   "total_ms": 18.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -162.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-15x6-s2",
+   "solve_ms": 0.867,
+   "total_ms": 18.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -162.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-30x10-s3",
+   "solve_ms": 1.265,
+   "total_ms": 53.942,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.75,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-30x10-s3",
+   "solve_ms": 1.265,
+   "total_ms": 53.942,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.75,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-30x10-s3",
+   "solve_ms": 1.265,
+   "total_ms": 53.942,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.75,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-50x14-s4",
+   "solve_ms": 1.723,
+   "total_ms": 120.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -238.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-50x14-s4",
+   "solve_ms": 1.723,
+   "total_ms": 120.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -238.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-50x14-s4",
+   "solve_ms": 1.723,
+   "total_ms": 120.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -238.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-80x20-s5",
+   "solve_ms": 2.89,
+   "total_ms": 265.987,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -210.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-80x20-s5",
+   "solve_ms": 2.89,
+   "total_ms": 265.987,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -210.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-80x20-s5",
+   "solve_ms": 2.89,
+   "total_ms": 265.987,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -210.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-120x25-s6",
+   "solve_ms": 4.706,
+   "total_ms": 524.42,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -182.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-120x25-s6",
+   "solve_ms": 4.706,
+   "total_ms": 524.42,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -182.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "LP",
+   "engine": "HiGHS",
+   "instance": "production-planning-120x25-s6",
+   "solve_ms": 4.706,
+   "total_ms": 524.42,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -182.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 14.862,
+   "total_ms": 20.154,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 14.862,
+   "total_ms": 20.154,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 14.862,
+   "total_ms": 20.154,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 5.899,
+   "total_ms": 11.245,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 5.899,
+   "total_ms": 11.245,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 5.899,
+   "total_ms": 11.245,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 4.653,
+   "total_ms": 9.375,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 4.653,
+   "total_ms": 9.375,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-6x3-s1",
+   "solve_ms": 4.653,
+   "total_ms": 9.375,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -157.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 19.397,
+   "total_ms": 27.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 19.397,
+   "total_ms": 27.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 19.397,
+   "total_ms": 27.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.783,
+   "total_ms": 15.734,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.783,
+   "total_ms": 15.734,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.783,
+   "total_ms": 15.734,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.022,
+   "total_ms": 15.768,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.022,
+   "total_ms": 15.768,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-10x4-s2",
+   "solve_ms": 6.022,
+   "total_ms": 15.768,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -165.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 3.861,
+   "total_ms": 18.486,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.00000000000003,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 3.861,
+   "total_ms": 18.486,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.00000000000003,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 3.861,
+   "total_ms": 18.486,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.00000000000003,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 6.597,
+   "total_ms": 20.825,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 6.597,
+   "total_ms": 20.825,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 6.597,
+   "total_ms": 20.825,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 5.628,
+   "total_ms": 19.679,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 5.628,
+   "total_ms": 19.679,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-14x5-s3",
+   "solve_ms": 5.628,
+   "total_ms": 19.679,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -153.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 15.836,
+   "total_ms": 36.586,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 15.836,
+   "total_ms": 36.586,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 15.836,
+   "total_ms": 36.586,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 7.029,
+   "total_ms": 27.962,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 7.029,
+   "total_ms": 27.962,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 7.029,
+   "total_ms": 27.962,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 10.778,
+   "total_ms": 40.015,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 10.778,
+   "total_ms": 40.015,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-18x6-s4",
+   "solve_ms": 10.778,
+   "total_ms": 40.015,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -197.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 13.969,
+   "total_ms": 39.144,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 13.969,
+   "total_ms": 39.144,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 13.969,
+   "total_ms": 39.144,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 5.626,
+   "total_ms": 34.23,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 5.626,
+   "total_ms": 34.23,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 5.626,
+   "total_ms": 34.23,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 6.13,
+   "total_ms": 31.362,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 6.13,
+   "total_ms": 31.362,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-22x6-s5",
+   "solve_ms": 6.13,
+   "total_ms": 31.362,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -187.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 12.925,
+   "total_ms": 48.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 12.925,
+   "total_ms": 48.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 12.925,
+   "total_ms": 48.45,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 5.785,
+   "total_ms": 40.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 5.785,
+   "total_ms": 40.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 5.785,
+   "total_ms": 40.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 7.192,
+   "total_ms": 42.349,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 7.192,
+   "total_ms": 42.349,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "product-mix-26x7-s6",
+   "solve_ms": 7.192,
+   "total_ms": 42.349,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -432.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-6",
+   "solve_ms": 12.972,
+   "total_ms": 27.711,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-6",
+   "solve_ms": 12.972,
+   "total_ms": 27.711,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-6",
+   "solve_ms": 12.972,
+   "total_ms": 27.711,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-6",
+   "solve_ms": 6.566,
+   "total_ms": 20.307,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-6",
+   "solve_ms": 6.566,
+   "total_ms": 20.307,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-6",
+   "solve_ms": 6.566,
+   "total_ms": 20.307,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-6",
+   "solve_ms": 6.137,
+   "total_ms": 19.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-6",
+   "solve_ms": 6.137,
+   "total_ms": 19.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-6",
+   "solve_ms": 6.137,
+   "total_ms": 19.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 26.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-8",
+   "solve_ms": 13.774,
+   "total_ms": 38.476,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-8",
+   "solve_ms": 13.774,
+   "total_ms": 38.476,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-8",
+   "solve_ms": 13.774,
+   "total_ms": 38.476,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-8",
+   "solve_ms": 6.795,
+   "total_ms": 31.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-8",
+   "solve_ms": 6.795,
+   "total_ms": 31.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-8",
+   "solve_ms": 6.795,
+   "total_ms": 31.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-8",
+   "solve_ms": 9.06,
+   "total_ms": 33.188,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-8",
+   "solve_ms": 9.06,
+   "total_ms": 33.188,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-8",
+   "solve_ms": 9.06,
+   "total_ms": 33.188,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 30.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-10",
+   "solve_ms": 12.619,
+   "total_ms": 51.814,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-10",
+   "solve_ms": 12.619,
+   "total_ms": 51.814,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-10",
+   "solve_ms": 12.619,
+   "total_ms": 51.814,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-10",
+   "solve_ms": 8.081,
+   "total_ms": 48.56,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-10",
+   "solve_ms": 8.081,
+   "total_ms": 48.56,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-10",
+   "solve_ms": 8.081,
+   "total_ms": 48.56,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-10",
+   "solve_ms": 14.224,
+   "total_ms": 55.881,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-10",
+   "solve_ms": 14.224,
+   "total_ms": 55.881,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-10",
+   "solve_ms": 14.224,
+   "total_ms": 55.881,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-12",
+   "solve_ms": 14.734,
+   "total_ms": 94.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-12",
+   "solve_ms": 14.734,
+   "total_ms": 94.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-12",
+   "solve_ms": 14.734,
+   "total_ms": 94.148,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-12",
+   "solve_ms": 10.019,
+   "total_ms": 66.906,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-12",
+   "solve_ms": 10.019,
+   "total_ms": 66.906,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-12",
+   "solve_ms": 10.019,
+   "total_ms": 66.906,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-12",
+   "solve_ms": 17.233,
+   "total_ms": 74.564,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-12",
+   "solve_ms": 17.233,
+   "total_ms": 74.564,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-12",
+   "solve_ms": 17.233,
+   "total_ms": 74.564,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 31.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-14",
+   "solve_ms": 13.609,
+   "total_ms": 89.535,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-14",
+   "solve_ms": 13.609,
+   "total_ms": 89.535,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "assignment-14",
+   "solve_ms": 13.609,
+   "total_ms": 89.535,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-14",
+   "solve_ms": 10.449,
+   "total_ms": 85.73,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-14",
+   "solve_ms": 10.449,
+   "total_ms": 85.73,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "assignment-14",
+   "solve_ms": 10.449,
+   "total_ms": 85.73,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-14",
+   "solve_ms": 23.275,
+   "total_ms": 97.489,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-14",
+   "solve_ms": 23.275,
+   "total_ms": 97.489,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "assignment-14",
+   "solve_ms": 23.275,
+   "total_ms": 97.489,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-12x4",
+   "solve_ms": 12.133,
+   "total_ms": 33.695,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-12x4",
+   "solve_ms": 12.133,
+   "total_ms": 33.695,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-12x4",
+   "solve_ms": 12.133,
+   "total_ms": 33.695,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-12x4",
+   "solve_ms": 6.626,
+   "total_ms": 28.263,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-12x4",
+   "solve_ms": 6.626,
+   "total_ms": 28.263,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-12x4",
+   "solve_ms": 6.626,
+   "total_ms": 28.263,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-12x4",
+   "solve_ms": 7.293,
+   "total_ms": 29.08,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-12x4",
+   "solve_ms": 7.293,
+   "total_ms": 29.08,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-12x4",
+   "solve_ms": 7.293,
+   "total_ms": 29.08,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 40.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-16x4",
+   "solve_ms": 12.988,
+   "total_ms": 40.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-16x4",
+   "solve_ms": 12.988,
+   "total_ms": 40.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-16x4",
+   "solve_ms": 12.988,
+   "total_ms": 40.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-16x4",
+   "solve_ms": 7.191,
+   "total_ms": 35.089,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-16x4",
+   "solve_ms": 7.191,
+   "total_ms": 35.089,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-16x4",
+   "solve_ms": 7.191,
+   "total_ms": 35.089,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-16x4",
+   "solve_ms": 8.61,
+   "total_ms": 37.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-16x4",
+   "solve_ms": 8.61,
+   "total_ms": 37.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-16x4",
+   "solve_ms": 8.61,
+   "total_ms": 37.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 62.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-20x5",
+   "solve_ms": 32.747,
+   "total_ms": 77.152,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-20x5",
+   "solve_ms": 32.747,
+   "total_ms": 77.152,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "HiGHS",
+   "instance": "gap-20x5",
+   "solve_ms": 32.747,
+   "total_ms": 77.152,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-20x5",
+   "solve_ms": 10.149,
+   "total_ms": 57.925,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 81.99999999999999,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-20x5",
+   "solve_ms": 10.149,
+   "total_ms": 57.925,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 81.99999999999999,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "SCIP",
+   "instance": "gap-20x5",
+   "solve_ms": 10.149,
+   "total_ms": 57.925,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 81.99999999999999,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-20x5",
+   "solve_ms": 19.356,
+   "total_ms": 67.338,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-20x5",
+   "solve_ms": 19.356,
+   "total_ms": 67.338,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_ASSIGNMENT",
+   "engine": "CP-SAT",
+   "instance": "gap-20x5",
+   "solve_ms": 19.356,
+   "total_ms": 67.338,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 82.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.221,
+   "total_ms": 19.83,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.221,
+   "total_ms": 19.83,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.221,
+   "total_ms": 19.83,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.428,
+   "total_ms": 18.669,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.428,
+   "total_ms": 18.669,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 10.428,
+   "total_ms": 18.669,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 5.834,
+   "total_ms": 13.912,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 5.834,
+   "total_ms": 13.912,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-3jobs",
+   "solve_ms": 5.834,
+   "total_ms": 13.912,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 13.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 13.553,
+   "total_ms": 28.344,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 13.553,
+   "total_ms": 28.344,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 13.553,
+   "total_ms": 28.344,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 12.597,
+   "total_ms": 27.012,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 12.597,
+   "total_ms": 27.012,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 12.597,
+   "total_ms": 27.012,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 7.029,
+   "total_ms": 20.599,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 7.029,
+   "total_ms": 20.599,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-4jobs",
+   "solve_ms": 7.029,
+   "total_ms": 20.599,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 19.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 61.685,
+   "total_ms": 82.246,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 61.685,
+   "total_ms": 82.246,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 61.685,
+   "total_ms": 82.246,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 16.871,
+   "total_ms": 37.642,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 16.871,
+   "total_ms": 37.642,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 16.871,
+   "total_ms": 37.642,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 9.36,
+   "total_ms": 29.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 9.36,
+   "total_ms": 29.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-5jobs",
+   "solve_ms": 9.36,
+   "total_ms": 29.655,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 22.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 94.741,
+   "total_ms": 125.294,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 94.741,
+   "total_ms": 125.294,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 94.741,
+   "total_ms": 125.294,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 83.335,
+   "total_ms": 113.804,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 83.335,
+   "total_ms": 113.804,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 83.335,
+   "total_ms": 113.804,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 15.496,
+   "total_ms": 48.943,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 15.496,
+   "total_ms": 48.943,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-6jobs",
+   "solve_ms": 15.496,
+   "total_ms": 48.943,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 24.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 372.25,
+   "total_ms": 413.781,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 372.25,
+   "total_ms": 413.781,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "HiGHS",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 372.25,
+   "total_ms": 413.781,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 2557.272,
+   "total_ms": 2598.343,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 2557.272,
+   "total_ms": 2598.343,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "SCIP",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 2557.272,
+   "total_ms": 2598.343,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 49.46,
+   "total_ms": 90.438,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 49.46,
+   "total_ms": 90.438,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_BIG_M",
+   "engine": "CP-SAT",
+   "instance": "job-shop-7jobs",
+   "solve_ms": 49.46,
+   "total_ms": 90.438,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 29.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 18.513,
+   "total_ms": 22.63,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 18.513,
+   "total_ms": 22.63,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 18.513,
+   "total_ms": 22.63,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 5.377,
+   "total_ms": 9.229,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 5.377,
+   "total_ms": 9.229,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 5.377,
+   "total_ms": 9.229,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 4.166,
+   "total_ms": 7.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 4.166,
+   "total_ms": 7.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-6s-s1",
+   "solve_ms": 4.166,
+   "total_ms": 7.977,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 147.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 18.087,
+   "total_ms": 23.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 18.087,
+   "total_ms": 23.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 18.087,
+   "total_ms": 23.185,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 5.385,
+   "total_ms": 10.256,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 5.385,
+   "total_ms": 10.256,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 5.385,
+   "total_ms": 10.256,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 4.356,
+   "total_ms": 9.319,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 4.356,
+   "total_ms": 9.319,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-7d-8s-s2",
+   "solve_ms": 4.356,
+   "total_ms": 9.319,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 124.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 3.746,
+   "total_ms": 11.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 3.746,
+   "total_ms": 11.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 3.746,
+   "total_ms": 11.758,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.645,
+   "total_ms": 13.593,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.645,
+   "total_ms": 13.593,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.645,
+   "total_ms": 13.593,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.014,
+   "total_ms": 12.989,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.014,
+   "total_ms": 12.989,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-8s-s3",
+   "solve_ms": 5.014,
+   "total_ms": 12.989,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 168.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 18.274,
+   "total_ms": 28.06,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 18.274,
+   "total_ms": 28.06,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 18.274,
+   "total_ms": 28.06,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 5.752,
+   "total_ms": 15.346,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 5.752,
+   "total_ms": 15.346,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 5.752,
+   "total_ms": 15.346,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 4.843,
+   "total_ms": 15.176,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 4.843,
+   "total_ms": 15.176,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-14d-10s-s4",
+   "solve_ms": 4.843,
+   "total_ms": 15.176,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 143.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 17.331,
+   "total_ms": 32.883,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 17.331,
+   "total_ms": 32.883,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 17.331,
+   "total_ms": 32.883,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.713,
+   "total_ms": 21.354,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.713,
+   "total_ms": 21.354,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.713,
+   "total_ms": 21.354,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.734,
+   "total_ms": 21.379,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.734,
+   "total_ms": 21.379,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-21d-12s-s5",
+   "solve_ms": 5.734,
+   "total_ms": 21.379,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 144.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 17.133,
+   "total_ms": 36.595,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 17.133,
+   "total_ms": 36.595,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 17.133,
+   "total_ms": 36.595,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 5.799,
+   "total_ms": 26.849,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 5.799,
+   "total_ms": 26.849,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 5.799,
+   "total_ms": 26.849,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 6.865,
+   "total_ms": 27.065,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 6.865,
+   "total_ms": 27.065,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "workforce-28d-12s-s6",
+   "solve_ms": 6.865,
+   "total_ms": 27.065,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": 150.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 10.374,
+   "total_ms": 18.187,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 10.374,
+   "total_ms": 18.187,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 10.374,
+   "total_ms": 18.187,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 4.43,
+   "total_ms": 11.365,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 4.43,
+   "total_ms": 11.365,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 4.43,
+   "total_ms": 11.365,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 3.411,
+   "total_ms": 10.618,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 3.411,
+   "total_ms": 10.618,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-20x1-s1",
+   "solve_ms": 3.411,
+   "total_ms": 10.618,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -99.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 116.454,
+   "total_ms": 136.803,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 116.454,
+   "total_ms": 136.803,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 116.454,
+   "total_ms": 136.803,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 47.322,
+   "total_ms": 68.279,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 47.322,
+   "total_ms": 68.279,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 47.322,
+   "total_ms": 68.279,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 21.508,
+   "total_ms": 42.629,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 21.508,
+   "total_ms": 42.629,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-30x3-s2",
+   "solve_ms": 21.508,
+   "total_ms": 42.629,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -96.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 673.385,
+   "total_ms": 712.126,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.00000000000074,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 673.385,
+   "total_ms": 712.126,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.00000000000074,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 673.385,
+   "total_ms": 712.126,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.00000000000074,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 91.922,
+   "total_ms": 132.747,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 91.922,
+   "total_ms": 132.747,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 91.922,
+   "total_ms": 132.747,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 30.062,
+   "total_ms": 67.336,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 30.062,
+   "total_ms": 67.336,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-35x6-s3",
+   "solve_ms": 30.062,
+   "total_ms": 67.336,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -101.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 9.987,
+   "total_ms": 22.505,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 9.987,
+   "total_ms": 22.505,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 9.987,
+   "total_ms": 22.505,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 6.116,
+   "total_ms": 19.445,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 6.116,
+   "total_ms": 19.445,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 6.116,
+   "total_ms": 19.445,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 5.09,
+   "total_ms": 18.202,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 5.09,
+   "total_ms": 18.202,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-25x2-s4",
+   "solve_ms": 5.09,
+   "total_ms": 18.202,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -104.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 595.164,
+   "total_ms": 660.38,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.00000000000009,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 595.164,
+   "total_ms": 660.38,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.00000000000009,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "HiGHS",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 595.164,
+   "total_ms": 660.38,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.00000000000009,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 78.786,
+   "total_ms": 143.828,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 78.786,
+   "total_ms": 143.828,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "SCIP",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 78.786,
+   "total_ms": 143.828,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 42.572,
+   "total_ms": 108.232,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 42.572,
+   "total_ms": 108.232,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "BINARY_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "knapsack-45x8-s5",
+   "solve_ms": 42.572,
+   "total_ms": 108.232,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -138.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-15x5",
+   "solve_ms": 24.219,
+   "total_ms": 38.905,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-15x5",
+   "solve_ms": 24.219,
+   "total_ms": 38.905,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-15x5",
+   "solve_ms": 24.219,
+   "total_ms": 38.905,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-15x5",
+   "solve_ms": 8.319,
+   "total_ms": 22.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-15x5",
+   "solve_ms": 8.319,
+   "total_ms": 22.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-15x5",
+   "solve_ms": 8.319,
+   "total_ms": 22.96,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-15x5",
+   "solve_ms": 8.119,
+   "total_ms": 22.988,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-15x5",
+   "solve_ms": 8.119,
+   "total_ms": 22.988,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-15x5",
+   "solve_ms": 8.119,
+   "total_ms": 22.988,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -225.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-30x8",
+   "solve_ms": 98.0,
+   "total_ms": 141.772,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.00000000027103,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-30x8",
+   "solve_ms": 98.0,
+   "total_ms": 141.772,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.00000000027103,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-30x8",
+   "solve_ms": 98.0,
+   "total_ms": 141.772,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.00000000027103,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-30x8",
+   "solve_ms": 8.351,
+   "total_ms": 52.665,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-30x8",
+   "solve_ms": 8.351,
+   "total_ms": 52.665,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-30x8",
+   "solve_ms": 8.351,
+   "total_ms": 52.665,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-30x8",
+   "solve_ms": 27.385,
+   "total_ms": 70.76,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-30x8",
+   "solve_ms": 27.385,
+   "total_ms": 70.76,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-30x8",
+   "solve_ms": 27.385,
+   "total_ms": 70.76,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -480.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-20x6",
+   "solve_ms": 5.046,
+   "total_ms": 27.935,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-20x6",
+   "solve_ms": 5.046,
+   "total_ms": 27.935,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-20x6",
+   "solve_ms": 5.046,
+   "total_ms": 27.935,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-20x6",
+   "solve_ms": 7.35,
+   "total_ms": 30.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-20x6",
+   "solve_ms": 7.35,
+   "total_ms": 30.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-20x6",
+   "solve_ms": 7.35,
+   "total_ms": 30.184,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-20x6",
+   "solve_ms": 7.599,
+   "total_ms": 29.777,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-20x6",
+   "solve_ms": 7.599,
+   "total_ms": 29.777,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-20x6",
+   "solve_ms": 7.599,
+   "total_ms": 29.777,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -378.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-25x5",
+   "solve_ms": 28.554,
+   "total_ms": 53.858,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-25x5",
+   "solve_ms": 28.554,
+   "total_ms": 53.858,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "HiGHS",
+   "instance": "integer-25x5",
+   "solve_ms": 28.554,
+   "total_ms": 53.858,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "HiGHS": "1.16.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-25x5",
+   "solve_ms": 11.183,
+   "total_ms": 36.162,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -433.99999999999994,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-25x5",
+   "solve_ms": 11.183,
+   "total_ms": 36.162,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -433.99999999999994,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "SCIP",
+   "instance": "integer-25x5",
+   "solve_ms": 11.183,
+   "total_ms": 36.162,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -433.99999999999994,
+   "versions": {
+    "SCIP": "6.3.0"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-25x5",
+   "solve_ms": 12.68,
+   "total_ms": 36.072,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-25x5",
+   "solve_ms": 12.68,
+   "total_ms": 36.072,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  },
+  {
+   "family": "INTEGER_GENERAL",
+   "engine": "CP-SAT",
+   "instance": "integer-25x5",
+   "solve_ms": 12.68,
+   "total_ms": 36.072,
+   "verified": true,
+   "status": "FINISHED/OPTIMAL",
+   "objective": -434.0,
+   "versions": {
+    "CP-SAT": "9.15.6755"
+   },
+   "config": {
+    "threads": 1,
+    "time_limit_s": 10.0
+   }
+  }
+ ]
+}

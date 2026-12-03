@@ -7,7 +7,7 @@ through the API is a human review record in FactoryMind's own database; it trigg
 
 import re
 
-from factorymind.api.app import create_app
+from qorvexa.api.app import create_app
 from tests.route_helpers import all_operations
 
 ALLOWED_MUTATING_OPERATIONS: frozenset[tuple[str, str]] = frozenset(
@@ -22,6 +22,25 @@ ALLOWED_MUTATING_OPERATIONS: frozenset[tuple[str, str]] = frozenset(
         ("POST", "/api/v1/incidents/{incident_id}/decisions"),  # human review record
         ("POST", "/api/v1/incidents/{incident_id}/observations"),  # human field observation
         ("POST", "/api/v1/incidents/{incident_id}/outcomes"),  # human outcome verification
+        ("POST", "/api/v1/industrial/sessions"),  # creates governed planning session
+        ("POST", "/api/v1/industrial/sessions/{session_id}/ingest"),  # intake proposals
+        ("POST", "/api/v1/industrial/sessions/{session_id}/confirm"),  # fact confirmation
+        ("POST", "/api/v1/industrial/sessions/{session_id}/assert"),  # asserted fact
+        ("POST", "/api/v1/industrial/sessions/{session_id}/assume"),  # default assumption
+        ("POST", "/api/v1/industrial/sessions/{session_id}/retract"),  # claim retraction
+        ("POST", "/api/v1/industrial/sessions/{session_id}/resolve"),  # conflict resolution
+        ("POST", "/api/v1/industrial/sessions/{session_id}/convert-units"),  # unit conversion
+        ("POST", "/api/v1/industrial/sessions/{session_id}/build"),  # build formulation
+        ("POST", "/api/v1/industrial/sessions/{session_id}/decide"),  # run optimization
+        ("POST", "/api/v1/industrial/sessions/{session_id}/decide-on"),  # human approval record
+        # a person's typed report of what happened; stored in our own database, controls nothing
+        ("POST", "/api/v1/industrial/sessions/{session_id}/outcomes"),
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/propose"),  # propose term
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/{term_id}/confirm"),  # confirm
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/{term_id}/reject"),  # reject
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/{term_id}/correct"),  # correct
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/{term_id}/deprecate"),  # deprecate
+        ("POST", "/api/v1/industrial/terminology/{factory_id}/{term_id}/rollback"),  # rollback
     }
 )
 
