@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">QORVEXA operator workflow</title>
+  <desc id="d">Five steps from plant data to a recorded decision: SENSE, UNDERSTAND, SIMULATE, DECIDE, LEARN. Every step is advisory and a person decides.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5eead4"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <text x="40" y="54" font-size="26" font-weight="700" fill="#f1f5f9">From a signal to a recorded decision</text>
+  <text x="40" y="82" font-size="15" fill="#94a3b8">Advisory at every step · read-only toward equipment · a named person approves</text>
+
+  <g font-size="15">
+    <g transform="translate(40,120)">
+      <rect width="196" height="200" rx="14" fill="#0f2a33" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="18" y="38" font-size="13" font-weight="700" fill="#5eead4" letter-spacing="2">01</text>
+      <text x="18" y="66" font-size="22" font-weight="700" fill="#f1f5f9">SENSE</text>
+      <text x="18" y="100" fill="#cbd5e1">Read-only data from</text>
+      <text x="18" y="121" fill="#cbd5e1">OPC UA, MQTT, Modbus,</text>
+      <text x="18" y="142" fill="#cbd5e1">historians; health checks</text>
+      <text x="18" y="163" fill="#cbd5e1">on each machine's history</text>
+    </g>
+    <g transform="translate(272,120)">
+      <rect width="196" height="200" rx="14" fill="#13233f" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="18" y="38" font-size="13" font-weight="700" fill="#93c5fd" letter-spacing="2">02</text>
+      <text x="18" y="66" font-size="22" font-weight="700" fill="#f1f5f9">UNDERSTAND</text>
+      <text x="18" y="100" fill="#cbd5e1">Event evidence, ranked</text>
+      <text x="18" y="121" fill="#cbd5e1">causes for and against,</text>
+      <text x="18" y="142" fill="#cbd5e1">cited documents (EN/AR),</text>
+      <text x="18" y="163" fill="#cbd5e1">photo inspection</text>
+    </g>
+    <g transform="translate(504,120)">
+      <rect width="196" height="200" rx="14" fill="#1e1b3a" stroke="#a78bfa" stroke-width="1.5"/>
+      <text x="18" y="38" font-size="13" font-weight="700" fill="#c4b5fd" letter-spacing="2">03</text>
+      <text x="18" y="66" font-size="22" font-weight="700" fill="#f1f5f9">SIMULATE</text>
+      <text x="18" y="100" fill="#cbd5e1">Digital twin and</text>
+      <text x="18" y="121" fill="#cbd5e1">planning models within</text>
+      <text x="18" y="142" fill="#cbd5e1">their validated limits</text>
+    </g>
+    <g transform="translate(736,120)">
+      <rect width="196" height="200" rx="14" fill="#33240f" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="18" y="38" font-size="13" font-weight="700" fill="#fcd34d" letter-spacing="2">04</text>
+      <text x="18" y="66" font-size="22" font-weight="700" fill="#f1f5f9">DECIDE</text>
+      <text x="18" y="100" fill="#cbd5e1">Options with costs and</text>
+      <text x="18" y="121" fill="#cbd5e1">risks; approval by a</text>
+      <text x="18" y="142" fill="#cbd5e1">second person</text>
+      <text x="18" y="163" fill="#cbd5e1">(separation of duties)</text>
+    </g>
+    <g transform="translate(968,120)">
+      <rect width="196" height="200" rx="14" fill="#10301f" stroke="#4ade80" stroke-width="1.5"/>
+      <text x="18" y="38" font-size="13" font-weight="700" fill="#86efac" letter-spacing="2">05</text>
+      <text x="18" y="66" font-size="22" font-weight="700" fill="#f1f5f9">LEARN</text>
+      <text x="18" y="100" fill="#cbd5e1">Outcomes and notes in a</text>
+      <text x="18" y="121" fill="#cbd5e1">tamper-evident audit</text>
+      <text x="18" y="142" fill="#cbd5e1">trail; past cases inform</text>
+      <text x="18" y="163" fill="#cbd5e1">the next investigation</text>
+    </g>
+  </g>
+  <g stroke="#5eead4" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="238" y1="220" x2="268" y2="220"/>
+    <line x1="470" y1="220" x2="500" y2="220"/>
+    <line x1="702" y1="220" x2="732" y2="220"/>
+    <line x1="934" y1="220" x2="964" y2="220"/>
+    <path d="M1066,324 C1066,380 138,380 138,328" stroke-dasharray="6 6"/>
+  </g>
+  <text x="600" y="404" text-anchor="middle" font-size="14" fill="#94a3b8">Feedback: recorded outcomes improve the next investigation</text>
+</svg>

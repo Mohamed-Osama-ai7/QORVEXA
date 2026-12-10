@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">QORVEXA system overview</title>
+  <desc id="d">Four layers: read-only plant data, evidence and intelligence, decision and governance, and English/Arabic interfaces. Data flows up from plant systems; nothing flows back to equipment.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101a2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#f1f5f9">System overview</text>
+  <text x="40" y="80" font-size="15" fill="#94a3b8">Runs at the site on ordinary CPUs · no plant data sent to an external AI service</text>
+
+  <!-- Interfaces -->
+  <rect x="40" y="104" width="1120" height="74" rx="12" fill="#13233f" stroke="#60a5fa"/>
+  <text x="62" y="134" font-size="18" font-weight="700" fill="#f1f5f9">Interfaces</text>
+  <text x="62" y="160" font-size="15" fill="#cbd5e1">Web application in English and Arabic (right-to-left) · documented web API · single sign-on</text>
+
+  <!-- Decision -->
+  <rect x="40" y="196" width="1120" height="74" rx="12" fill="#33240f" stroke="#fbbf24"/>
+  <text x="62" y="226" font-size="18" font-weight="700" fill="#f1f5f9">Decision and governance</text>
+  <text x="62" y="252" font-size="15" fill="#cbd5e1">Options and approvals (separation of duties) · read-only automation with budgets and timeouts · verifiable audit trail · tenant isolation</text>
+
+  <!-- Intelligence -->
+  <rect x="40" y="288" width="1120" height="150" rx="12" fill="#1e1b3a" stroke="#a78bfa"/>
+  <text x="62" y="318" font-size="18" font-weight="700" fill="#f1f5f9">Evidence and intelligence (advisory, abstains when unsure)</text>
+  <g font-size="14" fill="#e2e8f0">
+    <rect x="62" y="334" width="250" height="40" rx="8" fill="#2a2550"/><text x="78" y="359">Health and anomaly warning</text>
+    <rect x="326" y="334" width="250" height="40" rx="8" fill="#2a2550"/><text x="342" y="359">Event evidence packages</text>
+    <rect x="590" y="334" width="250" height="40" rx="8" fill="#2a2550"/><text x="606" y="359">Root-cause ranking</text>
+    <rect x="854" y="334" width="284" height="40" rx="8" fill="#2a2550"/><text x="870" y="359">Visual surface inspection</text>
+    <rect x="62" y="384" width="250" height="40" rx="8" fill="#2a2550"/><text x="78" y="409">Document Q&amp;A with citations</text>
+    <rect x="326" y="384" width="250" height="40" rx="8" fill="#2a2550"/><text x="342" y="409">Digital twin (validated horizon)</text>
+    <rect x="590" y="384" width="250" height="40" rx="8" fill="#2a2550"/><text x="606" y="409">Optimisation, verified results</text>
+    <rect x="854" y="384" width="284" height="40" rx="8" fill="#2a2550"/><text x="870" y="409">Knowledge graph of the plant</text>
+  </g>
+
+  <!-- Plant data -->
+  <rect x="40" y="456" width="1120" height="74" rx="12" fill="#0f2a33" stroke="#2dd4bf"/>
+  <text x="62" y="486" font-size="18" font-weight="700" fill="#f1f5f9">Plant data — read only</text>
+  <text x="62" y="512" font-size="15" fill="#cbd5e1">OPC UA · MQTT · Modbus TCP · historians · maintenance / MES web services · documents · photos</text>
+  <text x="1138" y="512" text-anchor="end" font-size="14" font-weight="700" fill="#f87171">no writes to machines</text>
+  <g fill="#5eead4">
+    <polygon points="1092,453 1108,453 1100,441"/>
+    <polygon points="1092,285 1108,285 1100,273"/>
+    <polygon points="1092,193 1108,193 1100,181"/>
+  </g>
+</svg>
