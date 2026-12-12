@@ -78,6 +78,13 @@ All numbers, methods and caveats: [docs/initiative/EVALUATION_SUMMARY.md](docs/i
 - **Tenant isolation, single sign-on and an audit trail** that can be verified end to end.
 - **Local AI.** Models run on the site's own CPU; no plant data is sent to an external AI provider.
 
+## Demo video
+
+[Watch the QORVEXA product demo (1080p, about 1:49, English voice-over, Arabic subtitles)](https://github.com/Mohamed-Osama-ai7/QORVEXA/blob/main/demo/QORVEXA_Product_Demo.mp4)
+
+Recorded from the local demonstration installation. All data shown is sample or recorded benchmark data, not a live factory.
+QORVEXA is advisory-only and never controls equipment.
+
 ## 7. Screenshots
 
 Screenshots are from the local demonstration installation with sample data. Every screen in the demo
