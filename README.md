@@ -80,7 +80,7 @@ All numbers, methods and caveats: [docs/initiative/EVALUATION_SUMMARY.md](docs/i
 
 ## Demo video
 
-[Watch the QORVEXA product demo (1080p, about 1:49, English voice-over, Arabic subtitles)](https://github.com/Mohamed-Osama-ai7/QORVEXA/blob/main/demo/QORVEXA_Product_Demo.mp4)
+[Watch the QORVEXA product demo on Google Drive (1080p, about 1:49, English voice-over, Arabic subtitles)](https://drive.google.com/file/d/18JTXUReBEn4e7JhAFJmwJeIzVa1zmpcK/view?usp=drive_link)
 
 Recorded from the local demonstration installation. All data shown is sample or recorded benchmark data, not a live factory.
 QORVEXA is advisory-only and never controls equipment.
